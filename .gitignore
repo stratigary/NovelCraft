@@ -1,0 +1,19 @@
+# Book content — never commit generated books to the system repo.
+# Clone this repo to start a new book; books live on your local machine only.
+books/*
+!books/.gitkeep
+!books/zero_point
+!books/zero_point/**
+
+# Word count logs and voice sweep reports are runtime artifacts
+**/wc_log.md
+**/voice_sweep_report.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+__pycache__/
