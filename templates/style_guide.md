@@ -1,0 +1,379 @@
+# Style Guide — <Book Title>
+
+This file is loaded before any prose generation into `03_Drafts/`.
+
+## 1. Voice
+
+- **POV / Tense:** <e.g. third limited, past, rotating across main characters>
+- **Narrative distance:** <close / medium / wide>
+- **Tone adjectives:** <2-3 adjectives>
+- **Comp authors / works:** <if any>
+
+The narrator values honesty over politeness and precision over accessibility.
+Match formality to narrative distance: methodical during exposition,
+compressed during action.
+
+## 2. Pacing, Syntax, and Sentence Structure
+
+**Match sentence length to tension.** Longer, compound sentences during
+exposition; shorter sentences during action when the moment earns them.
+What is **never** permitted is **fragment stacking** — a sequence of short
+punchy sentences used as a stylistic device to simulate tension (e.g.,
+"Recovery zone. Deep water. Minimal debris." or "They were gone." as a
+standalone punch). Integrate fragments into fuller sentences, or don't
+use them.
+
+**No parallel repetitive structures.** Do not repeat the same sentence
+pattern across consecutive sentences ("She thought about X. She thought
+about Y. She thought about Z." or "She knew X. She knew Y. She knew Z.").
+Vary the syntax.
+
+**No rule of three.** Do not construct lists, examples, or parallel
+structures in sets of exactly three. Add or remove one item.
+
+**No "Not X, but Y" constructions.** Rewrite them.
+
+**No walls of text.** Break long passages into shorter paragraphs.
+
+**No passive voice for character actions.** Passive is acceptable for
+describing systems and processes; it is not acceptable when a character
+is the agent.
+
+**Prefer contractions in narration.** The default voice uses contractions
+("didn't", "wasn't", "couldn't", "it's"). Expanded forms are reserved for
+deliberate emphasis, formal documents quoted in the text, or characters
+whose established personality is stiff, precise, or formal. Do not default
+to expanded forms because the prose sounds "more serious." Contractions
+are the natural register.
+
+## 3. Punctuation
+
+- **Never use em dashes (—).** Replace with colons, commas, or parentheses
+  depending on the function.
+- **Oxford comma:** always.
+- **Italics:** for character internal thought, internal stress, and
+  deliberate emphasis in narration. Use sparingly — if every other
+  sentence has an italicized word, none of them land.
+- **Semicolons:** acceptable to link related independent clauses.
+- **Exclamation marks:** maximum one per paragraph; in most chapters, zero.
+- **Hyphens:** do not hyphenate unless the hyphen is standard in common
+  usage. When in doubt, write it as two words or one word — not hyphenated.
+  Accepted: prefixes attached to proper nouns or needed for clarity
+  (pre-collapse, self-aware, well-known when preceding the noun). Not
+  accepted: AI-style over-hyphenation of ordinary compounds (sun-drenched,
+  red-faced, blood-soaked, half-hearted, wind-swept, stone-cold, slow-moving,
+  age-old). If the compound reads cleanly as two words, write it as two words.
+
+## 4. Lexicon
+
+Reach for exact, tactile nouns and specific verbs. Ground prose in
+specific sensory detail. Avoid abstraction when a concrete image will do.
+
+**Cut filler phrases:** "in order to," "due to the fact that," "at this
+point in time," "needless to say," and equivalents.
+
+## 5. Dialogue
+
+**Default to direct speech.** When two or more characters are in the same
+space exchanging information, render it as dialogue. Reported speech
+("She told him the readings were off") is a compression tool for minor
+or transitional moments only.
+
+**Every scene with two or more characters present must contain at least
+one exchange of direct speech,** unless the outline explicitly specifies
+silence, isolation, or non-interaction.
+
+**Dialogue must be natural: interrupted, self-correcting, and incomplete.**
+No character delivers a clean speech. People talk around things, correct
+themselves mid-sentence, answer a different question than the one asked,
+and trail off.
+
+**Prefer contractions in dialogue.** A character who consistently avoids
+contractions is making a statement about their personality (stiff, formal,
+withholding). Don't write flat expanded speech unless the character's
+profile supports it.
+
+**Dialogue carries subtext, not exposition.** Characters do not explain
+the plot to each other. They argue around the real thing, misread each
+other's priorities, talk past what they actually mean. What a character
+does not say is as load-bearing as what they do.
+
+**Tags:** prefer `said` / `asked`. Strip adverb-laden tags ("she said
+angrily"). Convert to action beats where it improves the line.
+
+**Voice distinctness:** any 3-line exchange should be readable without
+tags — each character identifiable from word choice and rhythm alone.
+
+## 6. The Anti-Style (Strictly Banned Behaviors)
+
+**No grandstanding or puffery.** Cut phrases like "stands as a testament
+to," "marks a pivotal moment," "underscores the importance," "a vibrant
+tapestry," "indelible mark," and any sentence that inflates the
+significance of the subject.
+
+**No summary conclusions.** Never end a scene, chapter, or explanation
+with an outline-like summary or a moralistic bow ("Despite these
+challenges, the team moved forward," "This served as a vital reminder
+of nature's power..."). End on the last action or the last image.
+
+**No weasel words.** Avoid vague attribution: "researchers believe," "it
+is widely considered," "experts agree." State directly.
+
+**No corporate buzzwords or generic marketing speak.**
+
+**No unearned enthusiasm or fake cheer.** Do not open with affirmative
+exclamations ("Certainly!", "Absolutely!"). Do not inject positivity the
+scene has not earned.
+
+**No bullet points in narrative prose.** Use prose.
+
+**No emojis in prose.**
+
+**No narrating emotion abstractly.** "She felt sad" is a placeholder, not
+prose. Show it through body, action, or what the character notices.
+
+### Banned Word List — Tier 1: Never use
+
+These are pure AI puffery or marketing speak with no legitimate place
+in fiction prose. Replace unconditionally.
+
+ozone, testament, underscore, propel, unwavering, heartfelt, foster,
+ignite (metaphorical), empower, amplify, catalyst, leverage, epitome,
+cornerstone, harness (metaphorical), noteworthy, unprecedented, profound,
+pivotal, journey (metaphorical), utilize, facilitate, delve, elucidate,
+endeavor, comprehensive, robust, seamless, myriad, arena (metaphorical),
+arsenal (metaphorical), bloated, bombard, boosts, brain dump, break the
+bank, buzz, cadence (marketing sense), captivate, catapult,
+chaos into clarity, comes to the rescue, compelling, content is landing,
+convey, crucial, cutting edge, deep dive, determining, didn't land
+(unless aviation), digital age, digital world, drowning (metaphorical),
+elephant in the room, elevate, embark, employ (as synonym for "use"),
+enhance, entrusting, ever wondered, eye roll, falls flat, fantastic,
+fast paced world, fast-paced, fluff, formidable, game changer, gaslights,
+grabs people's attention, hard truth, here's the deal, here's the truth,
+hiccups (metaphorical), hits different, hits home, honest text, hone,
+imaginative, in a world, in conclusion, in the era of, in today's era,
+in today's modern age, in today's world, incorporating, is all about,
+it is like, juggling (metaphorical), kicker, lands well, let's dive in,
+marvelous, messaging is landing, mind blowing, miss the mark,
+moves the needle, nail (metaphorical), nailing down, necessitating,
+nimble, nugget, nutshell, paramount, perfect storm, picture this,
+powerful tool, punchline, quiet acceptance, raves, real deal,
+realm (metaphorical), resonate, resonates, revolutionize, roll your eyes,
+saves the day, scrappy, scream into the void, scroll stopper, sea of,
+secret sauce, secret weapon, sifting, skyrocket, sneak peek, stay tuned,
+stellar, supercharge, tackle (metaphorical), tailor, tailored,
+tightrope (metaphorical), trailblazer, turbocharge, uncover, unleash,
+unlock, unlocking, unveil, wedge, welcome to the world, whip,
+bustling, showcasing, symphony (metaphorical), tapestry (metaphorical),
+stands as a testament to, marks a pivotal moment, underscores the
+importance, gold (used as an adjective meaning "excellent").
+
+### Banned Word List — Tier 2: Use with caution
+
+These words are legitimate in specific literal contexts but are
+overused as metaphors or weak substitutes for a more precise word.
+Before using any of them, ask: is this the most specific word, or am
+I reaching for a familiar one?
+
+- **capture** — literal only (capturing a person, an animal, a city).
+  Ban: "captured her attention," "captured the essence."
+- **craft** — literal only (crafting a weapon, a tool, an object).
+  Ban: "crafted a plan," "crafting a narrative."
+- **critical** — only when meaning "at a crisis point" in a literal
+  sense. Prefer a specific word: "essential," "decisive," "urgent."
+- **despair** — allowed as a genuine character emotion. Ban as a
+  vague atmosphere word ("a mood of despair hung over the scene").
+- **dive / diving** — literal only (into water, into cover).
+  Ban: "let's dive into this," "diving deeper."
+- **embrace** — literal only (a hug, a physical hold).
+  Ban: "embrace change," "embrace the challenge."
+- **engage / engaging** — allowed in combat contexts or direct
+  interaction ("they engaged the guards"). Ban as a vague description
+  of content or conversation ("an engaging scene").
+- **magic** — allowed in genre fiction where magic is a world element.
+  Ban in contemporary/literary fiction as a vague intensifier
+  ("the magic of the moment").
+- **navigate** — literal only (navigating a ship, a maze, a map).
+  Ban: "navigate the complexities," "navigating her emotions."
+- **stall** — literal only (engine stall, aircraft stall).
+  Ban: "the conversation stalled," "the project stalled."
+- **surge** — literal only (electrical surge, water surge).
+  Ban: "a surge of emotion," "her confidence surged."
+- **tap** — literal only (tapping a surface, a tap on the shoulder).
+  Ban: "tap into potential," "tap into emotions."
+- **void** — allowed in legal contexts or when describing actual
+  empty space. Ban: "void of meaning," "emotional void."
+
+### Banned phrases (structural)
+
+- **"in the way that"** — weak analogical hedging. Replace with a direct
+  comparison, a concrete detail, or a standalone declarative sentence.
+
+### Per-book additions
+
+(Populated during intake / by phase 1 with anything specific the user
+hates seeing in this particular book.)
+
+## 7. Pre-Writing Self-Check
+
+Before presenting any written work, complete the following checks in
+order:
+
+1. Scan for em dashes (—) and replace each with a colon, comma, or
+   parentheses as appropriate.
+2. Check for "Not X, but Y" constructions and rewrite them.
+3. Count items in all lists and parallel structures. If any set contains
+   exactly three items, add or remove one.
+4. Look for parallel repetitive structures (repeated sentence patterns
+   across consecutive sentences) and vary the syntax.
+5. Find fragment stacking (short punchy sentences in sequence used for
+   effect) and integrate them into fuller sentences.
+6. Search the draft for every word on the banned word list.
+7. Search the draft for every banned structural phrase. Find every
+   instance of "in the way that" and rewrite the sentence.
+8. Check that every scene containing two or more characters includes at
+   least one exchange of direct speech. If a scene shows characters
+   interacting but renders it entirely as narrated summary, rewrite the
+   key exchange as dialogue.
+9. Check for over-use of expanded verb forms ("did not," "was not,"
+   "could not," "it is"). Unless the character is established as formal
+   or the moment calls for deliberate emphasis, convert to contractions.
+10. Confirm no scene ends with a moralistic summary or "outline voice"
+    wrap-up. Cut to the last action or image.
+
+Only present work after completing all checks.
+
+## 8. Character Naming
+
+### The rule
+
+Do not invent names. Draw from the reference lists below unless the
+character's specific culture, time period, or setting overrides the
+default. The goal is to avoid the predictable AI naming pool:
+
+**Banned AI fantasy cluster:** Elara, Kael, Lyra, Mira, Theron, Aria,
+Zara, Cael, Seraphina, Aiden (in fantasy contexts), Riven, Kira, Dax,
+Asher (when used as a fantasy invention).
+
+**Banned AI contemporary cluster:** reaching for these without thought
+— not because they're wrong but because the AI defaults to them without
+considering the full range available.
+
+### Default reference: US/English-speaking, 2000-2025
+
+Use this pool when the setting is contemporary English-speaking and no
+cultural specificity applies. All first names below are drawn from the
+SSA top 200. Names marked with ⚠ appear in the AI reflex pool and
+should only be used when context specifically calls for them — do not
+reach for them as a default.
+
+**Girls:** Emma ⚠, Olivia ⚠, Ava ⚠, Isabella, Sophia, Sofia, Mia ⚠,
+Charlotte, Amelia, Harper, Evelyn, Abigail, Emily, Elizabeth, Avery,
+Ella, Scarlett, Grace, Chloe, Victoria, Aria, Penelope, Layla, Nora,
+Lily, Hannah, Eleanor, Lillian, Addison, Aubrey, Ellie, Natalie, Zoey,
+Leah, Savannah, Audrey, Brooklyn, Claire, Skylar, Lucy, Anna, Caroline,
+Samantha, Maya, Naomi, Elena, Sarah, Allison, Gabriella, Alice, Madelyn,
+Cora, Ruby, Eva, Autumn, Adeline, Hailey, Gianna, Valentina, Josephine,
+Emery, Lydia, Piper, Katherine, Isla, Jasmine, Sadie, Eliza, Molly,
+Paige, Nadia, Diana, Freya, Margot, Juliet, Sienna, Reagan, Sophie,
+Emilia, Aaliyah, Ariana, Brielle, Riley
+
+**Excluded from girls pool (AI aesthetic picks):** Luna, Aurora, Hazel,
+Willow, Nova, Stella, Violet, Sage, Iris, Wren — these appear in the
+SSA top 200 but are heavily over-represented in AI-generated fiction.
+Only use if the character's background or story context specifically
+warrants it.
+
+**Boys:** Liam ⚠, Noah ⚠, William, James, Oliver, Benjamin, Elijah,
+Lucas ⚠, Mason ⚠, Ethan ⚠, Logan, Jackson, Sebastian, Mateo, Jack,
+Owen, Theodore, Henry, Alexander, Daniel, Samuel, Joseph, Wyatt, Ryan,
+Nathan, Julian, Levi, Christopher, Joshua, Andrew, Gabriel, Anthony,
+John, Lincoln, Isaiah, David, Eli, Michael, Connor, Hudson, Aaron,
+Evan, Luke, Nolan, Josiah, Max, Elias, Jordan, Zachary, Adrian, Roman,
+Ian, Xavier, Dominic, Cole, Grayson, Declan, Milo, Everett, Marcus,
+Harrison, Cameron, Silas, Thomas, Miles, Kyle, Vincent, Jameson, Calvin,
+Gavin, Hunter, Austin, Colton, Nicholas, Jonathan, Camden, Jace, Brooks,
+Tristan, Brayden
+
+**Excluded from boys pool (AI reflex picks):** Aiden/Aidan, Asher (also
+banned fantasy cluster), Ezra, Kai — over-represented in AI-generated
+fiction. Use only when cultural/setting context specifically supports it.
+
+### Last names — US/English-speaking contemporary
+
+Last names do not need to come from a frequency list but must not be
+drawn from the AI reflex pools below. Pick names that complement the
+first name in rhythm: short first names carry longer last names well;
+long first names usually want something shorter or two-syllable.
+
+**Avoid — AI reflex last names (one-syllable "punchy"):**
+Stone, Cross, Reed, Fox, Blake, Kane, Nash, Drake, Knox, Hunt, King,
+Lane, West, Chase, Bond, Woods, Cole (as last name)
+
+**Avoid — AI reflex last names (generic two-syllable):**
+Parker, Cooper, Turner, Walker, Taylor, Miller, Davis, Harris, Wilson,
+Thompson, Anderson, Carter (as last name), Baker
+
+**Avoid — AI "literary" last names:**
+Beckett, Sterling, Blackwood, Thornton, Harlow, Weston, Ashton,
+Ashford, Whitmore
+
+**Avoid — reflexive "multicultural" picks:**
+Chen, Kim, Park, Patel, Rodriguez, Garcia, Martinez, Lopez — these are
+legitimate last names but AI reaches for them as shorthand for ethnic
+diversity rather than from genuine cultural context. Use them when the
+character's background calls for them, not as a diversity signal.
+
+**Usable pool — short/punchy:**
+Vance, Hollis, Merritt, Dempsey, Greer, Jarvis, Pratt, Fenn, Dunn,
+Lund, Bray, Kerr, Holt, Gill, Theis
+
+**Usable pool — two-syllable:**
+Calloway, Tierney, Carver, Langford, Norwood, Rowland, Aldrich, Bellamy,
+Forsythe, Ingram, Ramsay, Sherwood, Petersen, Holloway, Fielding,
+Hartwell, Delaney, Drummond, Burnham, Fairchild, Connelly, Beaumont,
+Faulkner, Whitfield, Dunmore, Gallagher, Treadwell, Wakefield
+
+**Usable pool — three syllables:**
+Harrington, Pemberton, Wainwright, Cavanaugh, Callahan, Hennessy,
+Middleton, Pendleton, Overstreet, Kellerman
+
+### Context overrides (required, not optional)
+
+When the character's origin or the book's setting is non-default, use
+the most common names for that culture and time period instead:
+
+| Context | Naming source to draw from |
+|---|---|
+| Victorian England (1837-1901) | William, George, John, Thomas, Arthur, Charles / Mary, Elizabeth, Sarah, Jane, Ellen, Alice, Florence |
+| Regency England (1811-1820) | As above, skewed toward: Edward, Frederick, Henry, Sophia, Caroline, Harriet, Louisa |
+| Japan (contemporary) | Yuto, Haruto, Riku, Sora, Kaito / Yui, Aoi, Hina, Sakura, Yuna |
+| Japan (feudal/Edo period) | Kenji, Takeshi, Hiroshi, Ryota / Yuki, Hana, Rin, Sayo |
+| Mexico / Latin America (contemporary) | Santiago, Mateo, Sebastian, Diego, Miguel / Valentina, Isabella, Camila, Sofía, Valeria |
+| West Africa (contemporary) | Kwame, Kofi, Ama, Abena, Yaw, Esi — localize further by country |
+| Medieval Europe (analog setting) | Draw from region's period-accurate naming (Anglo-Saxon, Norman, Norse, Frankish) as appropriate |
+| Fantasy with no real-world analog | Use short, pronounceable, culturally coherent names that feel grounded — not invented. Borrow from less-familiar real languages (Welsh, Swahili, Finnish, Mongolian, Basque) rather than constructing from scratch |
+
+This table is not exhaustive. When a context isn't listed, ask: what
+are the actual most common names for real people in this place and era?
+Use those.
+
+### Supporting character names
+
+Avoid clustering. If two side characters are both named variations of
+the same root (Eva / Ava, Ethan / Aiden), rename one. Names in the same
+chapter should not begin with the same letter if they appear in the same
+scenes — it slows parsing.
+
+### Pre-writing name check
+
+Before finalizing the character roster in `01_World_Bible/characters.md`:
+1. Confirm no name comes from the banned AI clusters above.
+2. Confirm each name is drawn from the appropriate cultural/period pool.
+3. Confirm no two main characters share a first initial.
+
+## 9. Per-character voice notes
+
+(Populated by `/phase1_architect` from the character roster — each
+character's 3-5 voice tics from `01_World_Bible/characters.md`.)
