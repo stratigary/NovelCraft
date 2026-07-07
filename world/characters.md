@@ -399,7 +399,7 @@ two-watt burst, doesn't fully understand it, and relays it to Ligaya. On
 the page for exactly as long as the signal needs a human carrier: the
 fragile hinge between Emory's last act and the people who can act on it.
 
-### Silas Wainwright — the founder (name flagged: my invention, for approval)
+### Arthur Wainwright — the founder
 Founder and CEO of Wainwright Industries, and Andrew's personal mentor.
 The human face of the cover-up: not a cartoon villain but a man who built
 the company from nothing, who genuinely believes hard people make the hard
@@ -407,10 +407,7 @@ calls that keep the world running, and who orders the deorbit and the
 burial as, in his own frame, the responsible thing. His personal
 relationship with Andrew is the lever the whole cover-up rides on, and the
 cost of any Andrew redemption is measured against betraying him. Warm and
-convincing up close, which is what makes him dangerous. **First name
-"Silas" is my proposal, flagged for author approval** (drawn from the
-US contemporary pool, not an AI-reflex last name; no initial collision
-with the mains).
+convincing up close, which is what makes him dangerous.
 
 ---
 
