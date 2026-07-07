@@ -1,9 +1,9 @@
-# NovelCraft
+# First Genesis
 
-A clone-per-novel writing template for Claude Code. **One repo = one
-novel.** Clone it, open Claude Code, and write a book collaboratively —
-the AI proposes with professional craft rationale at every stage, you
-approve or redirect, and nothing advances without you.
+A novel built with NovelCraft. **One repo = one novel.** Clone it, open
+Claude Code, and write a book collaboratively — the AI proposes with
+professional craft rationale at every stage, you approve or redirect,
+and nothing advances without you.
 
 ## Quick start
 
