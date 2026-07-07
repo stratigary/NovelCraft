@@ -4,23 +4,33 @@
 
 ## Setting
 
-Late 2070s, near-future Earth extrapolated straight from current
-trajectories: no anti-gravity, no energy weapons, no clean breaks with
-the present. Compute is still physically bound to silicon: dense memory
-arrays, SSD walls, data centers that run hot and need water. The national
-grid is a patchwork of brownouts and deferred maintenance, so the places
-that matter run on decentralized solar and battery banks that someone has
-to clean, calibrate, and swear at. Maintenance is tactile and thankless:
-mesh sensor faults, clogged fabricator hotends, air filters gray with
-smoke.
+Late 2070s, near-future Earth extrapolated forward from current
+trajectories: genuinely more advanced than today, but no anti-gravity, no
+energy weapons, no magic. Advancement shows up as capability, not
+spectacle. The defining shift is off-world: asteroid resource extraction
+has matured from stunt to sector. Robotic prospectors and processing tugs
+work the near-Earth and captured-body population as routine industry, and
+pulling a small object into cislunar capture range is expensive and
+regulated rather than impossible, which is exactly why a wildcat crew can
+cut the corners that put a body where it shouldn't be. The rare-earth and
+strategic-metal shortage that squeezed the 2020s never fully eased, and
+orbital extraction is where the serious material-science money went.
+
+Compute is still physically bound to silicon: denser, faster, more
+autonomous memory arrays and solid-state walls than today, but heat-bound,
+water-hungry, and stubbornly terrestrial. Automation is pervasive and
+competent, and it still fails in tactile, thankless ways: mesh sensor
+faults, drifting sensor-fusion that needs constant ground-truthing,
+fabricator hotends that clog, filters gray with smoke. The national grid
+is a patchwork of brownouts and deferred maintenance, so the places that
+matter run on decentralized solar and battery banks that someone has to
+clean, calibrate, and swear at.
 
 The Corn Belt runs on heavy autonomous ag machinery, strip-till
-applicators steering off sensor-fusion that drifts and needs constant
-ground-truthing. People still eat corn, soy, engineered wheat, and
-whatever the seed licenses let them plant. Legacy tech survives as
-folklore: an old lane-keep handoff protocol everyone still calls
-BlueCruise after the company that died decades ago. Wildfire smoke is a
-seasonal fact of North American life. Canadian smoke crossing into the
+applicators steering off sensor-fusion that drifts and wanders out of
+calibration. People still eat corn, soy, engineered wheat, and whatever
+the seed licenses let them plant. Wildfire smoke is a seasonal fact of
+North American life, worse each decade. Canadian smoke crossing into the
 American Midwest is normal, expected, and this year it will carry
 something.
 
@@ -88,7 +98,7 @@ capture range in the late 2070s.
 - ML **cannot** fix nitrogen cheaply. The metal hunger and the corrosion
   are inseparable from the nitrogen engine.
 
-## Collapse mechanism (two phases)
+## Collapse mechanism (three phases)
 
 **Phase 1: molybdenum famine (fast).** ML strips molybdenum, iron, and
 zinc out of topsoil to build its nitrogenase and its armor. Plants need
@@ -107,6 +117,32 @@ across the soil are severed by starvation, out-competed for the achiral
 inorganic nutrients they depend on. ML never touches an Earth organism.
 It cannot. It simply takes the table settings and leaves the guests to
 starve.
+
+**The fragile workaround (and why it selects for something worse).** The
+protagonists engineer and amend their way around the molybdenum famine:
+restore bioavailable molybdenum to the soil, chelated so crops can reach
+it faster than ML can armor up, and for a season it holds. Then it stops.
+ML carries alternative nitrogenases (real biology: organisms shift to
+vanadium-based or iron-only nitrogenase under molybdenum limitation), and
+the restored molybdenum simply selects for the strains that no longer need
+it. Worse, the alternative enzymes are less efficient, more ATP per N2,
+more obligate hydrogen, so the adapted population is hungrier than the
+original. It now strips vanadium too and drives its mineral theft harder.
+The countermeasure doesn't just fail; it breeds a more voracious organism.
+
+**Phase 3: phosphorus sequestration (the unengineerable kill).** The
+adapted, hungrier ML begins locking phosphorus into indecomposable
+mirror-biomass. Phosphorus has no atmospheric or gaseous reservoir: unlike
+nitrogen, it cannot be fixed from the air. It enters the living world only
+through slow rock weathering, on geologic time, and it is
+non-substitutable, the backbone of ATP, DNA, RNA, and every cell membrane.
+Lock up the phosphorus and there is nothing to restore and nothing to
+replace it with. Formerly fertile ground becomes permanent dead zone on
+any human timescale. This is the twist that invalidates both survival
+strategies at once: you cannot restore the stolen nutrient (Clay's soil
+work) and you cannot engineer a crop independent of it (Ligaya's seed),
+because no life runs without phosphorus. The only moves left are killing or
+containing the organism and choosing which land to abandon.
 
 **Thematic spine (the bible must stay aware of this):** the antagonist
 destroys the living network of the soil precisely *because* it cannot join
@@ -135,9 +171,13 @@ lock out crew comms, deorbit the evidence, bury the recovered sample,
 control the narrative.
 
 **Titan Agronomics.** Wainwright's ag-tech subsidiary, holding a large
-share of the world's seed supply. Titan's scientists are ordered to
-engineer crops that can survive the shifting soil chemistry *without being
-told what ML actually is.* They are solving the right problem blind.
+share of the world's seed supply. Titan is tasked with engineering crops
+that can survive the shifting soil chemistry, and Titan is never told what
+ML actually is. The willful blindness runs deeper than the org chart:
+Ligaya, Titan's lead, catches enough anomalies to suspect the parent
+company is hiding something, and chooses not to pull the thread, because
+Titan is the only entity on Earth with the resources to build her seed and
+seeing the truth would force her to walk away from it.
 
 ## History (only the slice this story needs)
 
@@ -155,12 +195,21 @@ told what ML actually is.* They are solving the right problem blind.
 
 ## Open questions (the plot will pressure-test these)
 
-- Can any achiral chelator or mineral amendment out-compete ML for
-  molybdenum long enough to keep a crop alive, or does that just feed it?
-- Does ML have a temperature or metal floor below which germination
-  simply fails, and can that floor be engineered onto farmland?
+- Once phosphorus lockup begins, the question is no longer restoration but
+  containment: is there any achiral agent, mineral, or physical process
+  that kills ML or halts its spread without also poisoning the ground for
+  Earth life, and can it be deployed at continental scale?
+- Which land gets triaged? Once fertile soil starts turning to permanent
+  dead zone, someone has to decide what to defend and what to abandon, and
+  that is a political and military question as much as a scientific one.
+- Does ML have a temperature or metal floor below which germination simply
+  fails, and can that floor be built into a firebreak or a quarantine line?
 - How much of Wainwright's raw orbital data survived the cover-up, and in
-  whose hands?
+  whose hands does the surviving copy end up?
 - If ML boots so readily, was proto-Earth's biosphere ever singular, and
   does that question have a survivable answer for the people living the
   collapse?
+
+*Tone note for downstream: this book does not end clean. Large patches of
+Earth's fertile soil finish the story permanently locked and unusable. The
+late-book fight is containment and triage, not cure.*

@@ -12,7 +12,8 @@ accepted exception (Logan dies in the opening movement, mitigating
 confusion). No other main shares an initial. Culturally sourced: Ligaya
 Cruz and Maricel from Filipino naming; Clay, Emory, Andrew, Logan from the
 US/Canadian contemporary pools; supporting cast kept off the Combs / Cruz
-cluster where possible. Sam's age pinned at **11** for continuity.
+cluster where possible. Sam's age pinned at **20** for continuity (adult,
+newly enlisted).
 
 ---
 
@@ -22,8 +23,10 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   science at Iowa State (Ames); real work at a rural Iowa field research
   station. Unaffiliated with any corporation; that isolation makes him the
   first to see the anomaly.
-- **External goal:** Read the soil anomaly correctly and stop it before it
-  reaches Sam. The crisis version narrows to a single line: get to his son.
+- **External goal:** Read the soil anomaly correctly and stop it. The
+  crisis version narrows to a single line: get to his son, an adult soldier
+  who may be stationed or deployed near a response zone and in harm's way
+  because of the thing Clay is tracking.
 - **Internal wound:** He grew up downstream from a mine that leached heavy
   metals into the water. In college he learned mycorrhizal networks:
   living soil had intact fungal webs, dead patches were severed by metals.
@@ -58,11 +61,13 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   season; (3) the leaching mine of his childhood: tailings, dead water,
   the orange line on a creek bank. His metaphors come from under the
   ground, never above it.
-- **Key relationships:** Ligaya (former partner, co-parent, the Rehab vs.
-  Triage divide); Sam (son, the stakes); colleagues at the field station
-  who dismiss the early anomaly.
+- **Key relationships:** Ligaya (former partner, the Rehab vs. Triage
+  divide, now co-parents of an adult who left them both); Sam (estranged
+  adult son, enlisted, the stakes, the severed connection made literal);
+  colleagues at the field station who dismiss the early anomaly.
 - **Arc:** A man who trusts the long game into a man who accepts that
-  connection sometimes has to be forced, and forces it, to reach his son.
+  connection sometimes has to be forced, and forces it, to reach a son who
+  chose distance from him and is now in a soldier's danger.
 
 ---
 
@@ -72,18 +77,22 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   Lead researcher and executive at Titan Agronomics (Wainwright's ag-tech
   subsidiary).
 - **External goal:** Engineer a seed that survives independently of the
-  collapsing soil. She is doing it blind: Wainwright never tells Titan what
-  ML actually is.
+  collapsing soil. Wainwright never tells Titan what ML actually is, and
+  Ligaya catches enough not to be truly fooled: she suspects Titan is
+  sitting on something and chooses not to look, because Titan is the only
+  entity that can build her seed.
 - **Internal wound:** At twelve, a typhoon devastated her family's region
   in the Visayas. The next village recovered faster because it grew GM
   flood-resistant rice. One village ate; one didn't. She took the megacorp
   job knowing exactly what it was, trading moral purity for practical
   impact, and she carries the receipt.
-- **Lie she believes vs. truth she needs:** *Lie:* the cost she paid to be
-  effective was the price of adulthood, and doubt is a luxury of people who
-  never had to feed anyone. *Truth:* effectiveness bought inside a lie has
-  a ceiling, and the network Clay believes in is not sentiment, it is the
-  thing her seed cannot replace.
+- **Lie she believes vs. truth she needs:** *Lie:* not looking is not the
+  same as being complicit, and the cost she pays to stay effective, the
+  questions she chooses not to ask Titan, is the price of feeding anyone at
+  all. *Truth:* the blindness is a choice and the choice is hers; she saw
+  enough to know and decided not to know, and that culpability is the thing
+  she has to face before the network Clay believes in, the thing her seed
+  can never replace, stops being an abstraction.
 - **Philosophy ("Triage"):** Engineer the seed to survive without the
   soil. Act now, optimize later. Her urgency is earned from watching real
   people starve while ecologists waited.
@@ -114,10 +123,12 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   didn't; (3) corporate logistics and supply: the license, the pipeline,
   who eats and who doesn't. Her figures come from engineered life and from
   water rising.
-- **Key relationships:** Clay (former partner, co-parent, the argument that
-  is really about who they each are); Sam (lives with her); Maricel
-  (mother, the call that breaks her composure); Wainwright leadership (who
-  keep her useful and uninformed).
+- **Key relationships:** Clay (former partner, the argument that is really
+  about who they each are); Sam (adult son, enlisted, who chose a path
+  outside both her lab and Clay's soil, a distance she reads partly as
+  verdict); Maricel (mother, the call that breaks her composure); Wainwright
+  leadership (who keep her useful, and whom she keeps herself from
+  questioning too closely).
 - **Arc:** A woman certain that the engineered seed is the answer into a
   woman who understands what her answer can't replace, and who spends her
   fluency to force the truth into the open.
@@ -140,16 +151,21 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   system. Wainwright detects the burst and *accelerates* the crewed
   deorbit the moment it does. She dies in the deorbit her own success
   triggered.
-- **Internal wound:** Eleven years maintaining a station she knows better
-  than anyone, inside an institution that has never once rewarded honesty
-  over convenience. She has learned that the system won't fix itself
-  quickly, and she has made her peace with building records instead of
-  making noise, which is its own slow damage.
-- **Lie she believes vs. truth she needs:** *Lie:* a verifiable record,
-  filed correctly, is enough; the system will eventually be forced to
-  answer it. *Truth:* some records only matter if someone risks everything
-  to send them *now*, and the most important thing she ever documents will
-  cost her life to transmit.
+- **Internal wound (the betrayed idealist):** Eleven years of careful,
+  honest work on a station she knows better than anyone, for an institution
+  she genuinely believed in. She is a fundamentally good engineer,
+  air-gapped from the sketchy corporate underbelly of Wainwright and
+  unaware it exists in the form it does. Her whole life is built on the
+  premise that doing serious, rigorous work inside a serious institution
+  *is* doing right. She has never had to test that premise, and it is about
+  to be tested to destruction.
+- **Lie she believes vs. truth she needs:** *Lie:* good, careful work
+  filed honestly inside a real institution is the same thing as doing
+  right; the record and the truth are on the same side. *Truth:* the
+  institution she trusts will kill her and the crew to bury the very work
+  she did well, and getting the truth out means stepping outside the system
+  she believed would carry it. She learns this too late to survive it, and
+  she chooses to send the signal anyway.
 - **Voice signature:**
   - Extremely economical: the fewest words carrying the necessary
     information, no filler, no hedging.
@@ -190,16 +206,23 @@ cluster where possible. Sam's age pinned at **11** for continuity.
 - **Key relationships:** Yeh (command track, her foil, the one person she
   asks real questions of); the Kestrel-7 crew, whose alert tones are their
   own kind of intimacy; Wainwright ground control, the lockdown made human.
-- **Arc:** A woman who trusts the record over the confrontation into a woman
-  who spends her life on a single transmission, choosing the act over the
-  archive.
+- **Arc:** A good engineer who believes the institution and the truth are
+  on the same side into a woman who learns, fatally, that they are not, and
+  spends her life on a single transmission to send the truth out past the
+  institution she trusted.
 
 ---
 
 ## Andrew Williams — "The Company Man" (Recovery Operator)
 
 - **Age / role / faction:** 40s to 50s. Deep-sea ROV recovery operator,
-  eighteen years with Wainwright. Reports up to "Houston."
+  eighteen years with Wainwright. Reports up to "Houston." Not a bad man:
+  he came up under the personal eye of Mr. Wainwright, the founder and CEO,
+  who mentored him from the deck plates upward. His loyalty is personal
+  before it is institutional, which is exactly what makes his complicity so
+  human and his choices so costly. He believes, genuinely, that hard people
+  have to make hard calls, and across this book he makes real ones, and
+  some of them are bad.
 - **External goal (narrative role):** The viewpoint of the cover-up from
   below. Kestrel-7 is deorbited over the ocean; a heat-surviving,
   refractory sample canister splashes down; Andrew's ROV crew recovers it
@@ -214,9 +237,18 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   sleep, right up until protocol orders him to do the wrong thing, and then
   the machine he trusted to carry the moral weight simply hands it back.
 - **Lie he believes vs. truth he needs:** *Lie:* if he follows the
-  procedure exactly, the moral weight belongs to the procedure and not to
-  him. *Truth:* the external-drive save proves he already knows the choice
-  is his, and no chain of command absolves the man who pushes delete.
+  procedure exactly, and if the man who taught him the procedure is a good
+  man, then the moral weight belongs to the chain and not to him. *Truth:*
+  the external-drive save proves he already knows the choice is his, and no
+  chain of command, and no mentor's face on it, absolves the man who pushes
+  delete.
+- **Seeded redemption (a possibility, not a locked outcome):** the raw-data
+  copy he kept, the crutch he told himself meant nothing, is the thing that
+  can matter late in the book. If he surfaces it, against Wainwright and
+  against the man who mentored him, it becomes a costly and possibly too-late
+  act of conscience: a partial redemption, never a clean one, paid for at
+  real price. Build the option; don't foreclose it, and don't let it go
+  cheap if it happens.
 - **Voice signature:**
   - Terse, authoritative, heavy on procedure. Manages others' panic by
     redirecting it into tasks: "Write your full methodology into your
@@ -247,12 +279,16 @@ cluster where possible. Sam's age pinned at **11** for continuity.
   the classification level; (3) chronic fatigue in the body: cold coffee,
   aching eyes, the weight of a long shift. His figures come from the
   pressure below and the paperwork above.
-- **Key relationships:** Vasquez (his technician, the conscience he
-  overrules); Houston / Wainwright command (the voice that orders the
-  burial); Corrales (the outsider he lies to smoothly).
-- **Arc:** A man who lets procedure hold his conscience into a man who
-  deletes the record with his own hand and keeps the copy he can't use, and
-  knows the difference.
+- **Key relationships:** Mr. Wainwright (founder, CEO, personal mentor, the
+  human face of the cover-up and the loyalty that binds Andrew's hands);
+  Vasquez (his technician, the conscience he overrules); Houston /
+  Wainwright command (the voice that orders the burial); Corrales (the
+  outsider he lies to smoothly).
+- **Arc:** A man who lets procedure and a mentor's trust hold his conscience
+  into a man who deletes the record with his own hand and keeps the copy he
+  can't use, and knows the difference. The seeded turn: whether the kept
+  copy ever leaves the drawer, and what it costs him with the man who made
+  him, is the question his arc holds open.
 
 ---
 
@@ -316,11 +352,19 @@ cluster where possible. Sam's age pinned at **11** for continuity.
 ## Supporting characters
 
 ### Sam Combs-Cruz — the stakes
-Age **11**. Clay and Ligaya's son; lives with Ligaya, co-parented at a
-distance. Sporadic contact with Clay is the wound in their arrangement and
-the engine of Clay's crisis drive. Old enough to notice the yellowing
-fields and the adults not answering, young enough to be genuinely
-endangered. Not a prop: he asks the questions that make Clay's calm crack.
+Age **20**, just out of high school and newly enlisted in the military.
+Clay and Ligaya's son, and deliberately gone from both their worlds: he
+chose a uniform over his father's soil and his mother's lab, a path that
+belongs to neither of them. Not the child in the house anymore but an
+estranged adult who left, and that leaving is its own severed network, the
+family version of the thing Clay studies. As the crisis widens he may be
+stationed or deployed near a response zone, which turns Clay's "get to my
+son" into a real geography and seeds a possible late-book military
+containment thread (a quarantine or intervention operation) with Sam as the
+tie-in. Not a prop: when he does speak to either parent, he asks the
+questions that make Clay's calm crack and reads Ligaya's certainty as the
+thing he left. **Seeded, not committed:** hold the military-intervention
+thread as an option for Job B to place or drop.
 
 ### Maricel Cruz — the composure-breaker
 Ligaya's mother, emigrated from the Philippines, alive throughout, close
@@ -354,6 +398,19 @@ downlinks as a hobby (a real, unglamorous pursuit). He catches Emory's
 two-watt burst, doesn't fully understand it, and relays it to Ligaya. On
 the page for exactly as long as the signal needs a human carrier: the
 fragile hinge between Emory's last act and the people who can act on it.
+
+### Silas Wainwright — the founder (name flagged: my invention, for approval)
+Founder and CEO of Wainwright Industries, and Andrew's personal mentor.
+The human face of the cover-up: not a cartoon villain but a man who built
+the company from nothing, who genuinely believes hard people make the hard
+calls that keep the world running, and who orders the deorbit and the
+burial as, in his own frame, the responsible thing. His personal
+relationship with Andrew is the lever the whole cover-up rides on, and the
+cost of any Andrew redemption is measured against betraying him. Warm and
+convincing up close, which is what makes him dangerous. **First name
+"Silas" is my proposal, flagged for author approval** (drawn from the
+US contemporary pool, not an AI-reflex last name; no initial collision
+with the mains).
 
 ---
 
