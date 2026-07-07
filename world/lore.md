@@ -17,20 +17,19 @@ strategic-metal shortage that squeezed the 2020s never fully eased, and
 orbital extraction is where the serious material-science money went.
 
 Compute is still physically bound to silicon: denser, faster, more
-autonomous memory arrays and solid-state walls than today, but heat-bound,
-water-hungry, and stubbornly terrestrial. Automation is pervasive and
-competent, and it still fails in tactile, thankless ways: mesh sensor
-faults, drifting sensor-fusion that needs constant ground-truthing,
-fabricator hotends that clog, filters gray with smoke. The national grid
-is a patchwork of brownouts and deferred maintenance, so the places that
-matter run on decentralized solar and battery banks that someone has to
-clean, calibrate, and swear at.
+autonomous than today, but heat-bound, water-hungry, and stubbornly
+terrestrial. Automation is pervasive and competent, and it still fails in
+tactile, thankless ways: mesh sensor faults, drifting sensor-fusion that
+needs constant ground-truthing, fabricator hotends that clog, filters gray
+with smoke. The grid is a patchwork of brownouts and deferred maintenance,
+so the places that matter run on decentralized solar and battery banks
+someone has to clean, calibrate, and swear at.
 
 The Corn Belt runs on heavy autonomous ag machinery, strip-till
-applicators steering off sensor-fusion that drifts and wanders out of
-calibration. People still eat corn, soy, engineered wheat, and whatever
-the seed licenses let them plant. Wildfire smoke is a seasonal fact of
-North American life, worse each decade. Canadian smoke crossing into the
+applicators steering off sensor-fusion that wanders out of calibration.
+People still eat corn, soy, engineered wheat, and whatever the seed
+licenses let them plant. Wildfire smoke is a seasonal fact of North
+American life, worse each decade. Canadian smoke crossing into the
 American Midwest is normal, expected, and this year it will carry
 something.
 
@@ -119,16 +118,16 @@ It cannot. It simply takes the table settings and leaves the guests to
 starve.
 
 **The fragile workaround (and why it selects for something worse).** The
-protagonists engineer and amend their way around the molybdenum famine:
-restore bioavailable molybdenum to the soil, chelated so crops can reach
-it faster than ML can armor up, and for a season it holds. Then it stops.
-ML carries alternative nitrogenases (real biology: organisms shift to
-vanadium-based or iron-only nitrogenase under molybdenum limitation), and
-the restored molybdenum simply selects for the strains that no longer need
-it. Worse, the alternative enzymes are less efficient, more ATP per N2,
-more obligate hydrogen, so the adapted population is hungrier than the
-original. It now strips vanadium too and drives its mineral theft harder.
-The countermeasure doesn't just fail; it breeds a more voracious organism.
+protagonists amend their way around the molybdenum famine: restore
+bioavailable molybdenum, chelated so crops reach it before ML can armor
+up. For a season it holds. Then it stops. ML carries alternative
+nitrogenases (real biology: organisms shift to vanadium-based or iron-only
+nitrogenase under molybdenum limitation), so the restored molybdenum
+simply selects for strains that no longer need it. Worse, the alternative
+enzymes are less efficient, more ATP and obligate hydrogen per N2, so the
+adapted population is hungrier than the original. It strips vanadium too
+and drives its mineral theft harder. The countermeasure doesn't just fail;
+it breeds a more voracious organism.
 
 **Phase 3: phosphorus sequestration (the unengineerable kill).** The
 adapted, hungrier ML begins locking phosphorus into indecomposable
@@ -195,19 +194,18 @@ seeing the truth would force her to walk away from it.
 
 ## Open questions (the plot will pressure-test these)
 
-- Once phosphorus lockup begins, the question is no longer restoration but
-  containment: is there any achiral agent, mineral, or physical process
-  that kills ML or halts its spread without also poisoning the ground for
-  Earth life, and can it be deployed at continental scale?
-- Which land gets triaged? Once fertile soil starts turning to permanent
-  dead zone, someone has to decide what to defend and what to abandon, and
-  that is a political and military question as much as a scientific one.
-- Does ML have a temperature or metal floor below which germination simply
-  fails, and can that floor be built into a firebreak or a quarantine line?
+- Once phosphorus lockup begins, containment replaces restoration: is
+  there any achiral agent or physical process that kills ML or halts its
+  spread without poisoning the ground for Earth life, deployable at
+  continental scale?
+- Which land gets triaged? Someone has to decide what to defend and what to
+  abandon, a political and military question as much as a scientific one.
+- Does ML have a temperature or metal floor below which germination fails,
+  and can that floor be built into a firebreak or quarantine line?
 - How much of Wainwright's raw orbital data survived the cover-up, and in
   whose hands does the surviving copy end up?
 - If ML boots so readily, was proto-Earth's biosphere ever singular, and
-  does that question have a survivable answer for the people living the
+  does that question have a survivable answer for the people in the
   collapse?
 
 *Tone note for downstream: this book does not end clean. Large patches of
