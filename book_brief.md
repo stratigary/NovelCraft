@@ -55,8 +55,8 @@ On proto-Earth, before the Theia impact 4.5 billion years ago, simple life evolv
 
 ## Structure
 
-- **Target chapters:** 35
-- **Target word count:** 110,000
+- **Target chapters:** flexible — to be set by story structure, not fixed in advance (nominal planning anchor ~35, not binding)
+- **Target word count:** ~110,000
 
 ## Notes
 
