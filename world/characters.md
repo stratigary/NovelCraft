@@ -1,0 +1,363 @@
+# Characters — First Genesis
+
+*Full profiles. Image systems are enforced downstream: a POV's figurative
+language is drawn only from that character's listed domains, never a
+generic pool.*
+
+## Naming discipline (applied)
+
+No banned AI clusters used. Main initials: **C**lay, **L**igaya, **E**mory,
+**A**ndrew, **L**ogan. Ligaya and Logan share **L** by the brief's
+accepted exception (Logan dies in the opening movement, mitigating
+confusion). No other main shares an initial. Culturally sourced: Ligaya
+Cruz and Maricel from Filipino naming; Clay, Emory, Andrew, Logan from the
+US/Canadian contemporary pools; supporting cast kept off the Combs / Cruz
+cluster where possible. Sam's age pinned at **11** for continuity.
+
+---
+
+## Clay Combs — "The Agronomist" (Cassandra)
+
+- **Age / role / faction:** Early 40s. Associate professor of soil
+  science at Iowa State (Ames); real work at a rural Iowa field research
+  station. Unaffiliated with any corporation; that isolation makes him the
+  first to see the anomaly.
+- **External goal:** Read the soil anomaly correctly and stop it before it
+  reaches Sam. The crisis version narrows to a single line: get to his son.
+- **Internal wound:** He grew up downstream from a mine that leached heavy
+  metals into the water. In college he learned mycorrhizal networks:
+  living soil had intact fungal webs, dead patches were severed by metals.
+  He has never stopped seeing the same severance in a hollowed-out rural
+  town. Connection is the thing he trusts and the thing he keeps watching
+  die.
+- **Lie he believes vs. truth he needs:** *Lie:* if you are patient enough
+  and right enough, the network heals itself and being correct is its own
+  sufficient act. *Truth:* some severances don't wait for the long game,
+  and refusing to force the moment is itself a choice with a body count,
+  including, nearly, his son's.
+- **Philosophy ("Rehab"):** Fix the soil, trust the network, play the long
+  game. The ecosystem is smarter than any single organism.
+- **Voice signature:**
+  - Midwestern plain-spoken *under* academic vocabulary; code-switches
+    (technical with colleagues, direct with everyone else).
+  - Lets a pause sit after he makes a point. Not waiting for approval,
+    just done.
+  - Reaches for the concrete specific over the abstraction: "the pH in the
+    top six inches dropped another point," not "the situation is
+    deteriorating." The data *is* the statement.
+  - Makes observations rather than asking rhetorical questions.
+  - **Never says** urgency-coded phrases ("we have to act now," "there's
+    no time") or corporate abstraction. Does not catastrophize aloud.
+  - **Under stress:** sentences shorten and go declarative, stripped to
+    bone. When truly frightened, especially about Sam, he names what he
+    sees in sequence because it steadies him. The reader should feel the
+    fear *through* his calm, not despite it.
+- **Image system:** (1) soil and fungal networks: hyphae, root tips, pH,
+  the water table, what a severed network looks like; (2) the field
+  station and working ground: augers, core samples, tile drainage, the
+  season; (3) the leaching mine of his childhood: tailings, dead water,
+  the orange line on a creek bank. His metaphors come from under the
+  ground, never above it.
+- **Key relationships:** Ligaya (former partner, co-parent, the Rehab vs.
+  Triage divide); Sam (son, the stakes); colleagues at the field station
+  who dismiss the early anomaly.
+- **Arc:** A man who trusts the long game into a man who accepts that
+  connection sometimes has to be forced, and forces it, to reach his son.
+
+---
+
+## Ligaya Cruz — "The Geneticist" (Pragmatist)
+
+- **Age / role / faction:** Early 40s, Filipino-American, first-generation.
+  Lead researcher and executive at Titan Agronomics (Wainwright's ag-tech
+  subsidiary).
+- **External goal:** Engineer a seed that survives independently of the
+  collapsing soil. She is doing it blind: Wainwright never tells Titan what
+  ML actually is.
+- **Internal wound:** At twelve, a typhoon devastated her family's region
+  in the Visayas. The next village recovered faster because it grew GM
+  flood-resistant rice. One village ate; one didn't. She took the megacorp
+  job knowing exactly what it was, trading moral purity for practical
+  impact, and she carries the receipt.
+- **Lie she believes vs. truth she needs:** *Lie:* the cost she paid to be
+  effective was the price of adulthood, and doubt is a luxury of people who
+  never had to feed anyone. *Truth:* effectiveness bought inside a lie has
+  a ceiling, and the network Clay believes in is not sentiment, it is the
+  thing her seed cannot replace.
+- **Philosophy ("Triage"):** Engineer the seed to survive without the
+  soil. Act now, optimize later. Her urgency is earned from watching real
+  people starve while ecologists waited.
+- **Voice signature:**
+  - Faster than Clay; thinks ahead of where she's speaking.
+  - Three modes: **Corporate** (longer, structured, strategic, a tool she
+    wields), **Scientific** (precise, no hedging: "indicates," not "seems
+    to suggest"), **Personal** (warmer, abrupt, vernacular, reserved for
+    Clay, Sam, Maricel).
+  - Grew up bilingual; code-switches to Filipino unconsciously, in emotion
+    or in moments of precision when English won't carry the weight. Not a
+    dramatic tell, just another register.
+  - Uses people's names more than Clay does; notices who is in a room;
+    asks direct questions rather than making observations (Clay's inverse).
+  - **Never says:** doesn't second-guess in public (doubt is private); no
+    ecological romanticism; doesn't defer before she has said her piece,
+    even to authority.
+  - **Under stress:** warmth switches off, clinical and efficient,
+    corporate shorthand for full sentences. Under pushback she gets
+    *sharper*, not quieter; a Clay-style silence reads to her as
+    capitulation. The thing that breaks through is a call from Maricel, and
+    the language that surfaces then is not always English. At her deepest,
+    she returns to the bedrock image: two villages, one typhoon, one
+    outcome. When she's there, she's already decided.
+- **Image system:** (1) genetics and molecular biology: sequence,
+  selection, expression, the seed itself; (2) the typhoon and the rice
+  paddies of the Visayas: flood, the dike, the harvest that came or
+  didn't; (3) corporate logistics and supply: the license, the pipeline,
+  who eats and who doesn't. Her figures come from engineered life and from
+  water rising.
+- **Key relationships:** Clay (former partner, co-parent, the argument that
+  is really about who they each are); Sam (lives with her); Maricel
+  (mother, the call that breaks her composure); Wainwright leadership (who
+  keep her useful and uninformed).
+- **Arc:** A woman certain that the engineered seed is the answer into a
+  woman who understands what her answer can't replace, and who spends her
+  fluency to force the truth into the open.
+
+---
+
+## Emory Hayes — "The Fixer" (Station Engineer)
+
+- **Age / role / faction:** Late 30s to early 40s. Orbital systems
+  engineer aboard Kestrel-7, Wainwright's crewed platform, eleven years on
+  station. Came up through the trades, a military engineering corps, before
+  systems and orbital work. She stayed technical rather than take the
+  command track her colleague Yeh took: more comfortable with a tool than a
+  title.
+- **External goal (narrative role):** Get the warning and the data out past
+  Wainwright's software lockdown. Everything in her arc builds to one act:
+  bypassing a pre-firmware two-watt proximity antenna that sits *outside*
+  the software lockdown's scope, via a risky EVA, to burst-transmit. She
+  does not hack. She read the technical documentation and navigated the
+  system. Wainwright detects the burst and *accelerates* the crewed
+  deorbit the moment it does. She dies in the deorbit her own success
+  triggered.
+- **Internal wound:** Eleven years maintaining a station she knows better
+  than anyone, inside an institution that has never once rewarded honesty
+  over convenience. She has learned that the system won't fix itself
+  quickly, and she has made her peace with building records instead of
+  making noise, which is its own slow damage.
+- **Lie she believes vs. truth she needs:** *Lie:* a verifiable record,
+  filed correctly, is enough; the system will eventually be forced to
+  answer it. *Truth:* some records only matter if someone risks everything
+  to send them *now*, and the most important thing she ever documents will
+  cost her life to transmit.
+- **Voice signature:**
+  - Extremely economical: the fewest words carrying the necessary
+    information, no filler, no hedging.
+  - Technical precision: "0.8 kPa over fourteen hours," not "a noticeable
+    pressure drop." Volunteers data, not interpretation. Procedural
+    language bleeds into everything.
+  - Doesn't ask questions she knows the answer to, except navigational
+    ones, with Yeh.
+  - Doesn't argue. She presents data and lets it sit where people can see
+    it, sometimes literally: a failed pipe section set on the ops-bay
+    console so the board readout shows above it. Escalates through the
+    system (urgent tickets, parallel copies, preserved evidence), never
+    verbally.
+  - **Institutional fluency (her most distinctive trait):** fluent in
+    bureaucratic systems, practically not cynically. Knows what ticket
+    language gets action versus an automated ack, and knows which channels
+    predate the current firmware and fall outside a lockdown's scope.
+  - **Never says:** no speculation aloud (only in the maintenance log, in
+    defensible language); no accusations; no "I think" or "I believe" in
+    professional contexts; no direct expression of fear.
+  - **Under stress:** more minimal, sentences strip further. Her hands need
+    something, so she starts physical work, cleaning things that don't need
+    it, rerunning checks, and she knows she's doing it and does it anyway.
+    When compression goes far enough the trades vocabulary surfaces: a
+    flat, functional swear, the machinist-who-stripped-a-bolt kind. More
+    often it's the *suppression*, a breath through the nose, jaw set, the
+    word visibly not said. **The tell:** when Emory is almost swearing, the
+    situation is worse than anything she has said aloud. At the deepest,
+    she thinks in calculations and timelines ("entry interface ninety to
+    one hundred twelve minutes") because numbers don't require emotional
+    management. She does not spiral; she sequences.
+- **Image system:** (1) station mechanical systems: pressure differentials,
+  seals, alert tones she knows by ear, the feel of a torque wrench at
+  spec; (2) the trades and machining: tolerances, a stripped thread, a
+  bolt taken past yield; (3) orbital mechanics and timelines: entry
+  interface, delta-v, the clock. Her figures are torque, tolerance, and
+  the descending number.
+- **Key relationships:** Yeh (command track, her foil, the one person she
+  asks real questions of); the Kestrel-7 crew, whose alert tones are their
+  own kind of intimacy; Wainwright ground control, the lockdown made human.
+- **Arc:** A woman who trusts the record over the confrontation into a woman
+  who spends her life on a single transmission, choosing the act over the
+  archive.
+
+---
+
+## Andrew Williams — "The Company Man" (Recovery Operator)
+
+- **Age / role / faction:** 40s to 50s. Deep-sea ROV recovery operator,
+  eighteen years with Wainwright. Reports up to "Houston."
+- **External goal (narrative role):** The viewpoint of the cover-up from
+  below. Kestrel-7 is deorbited over the ocean; a heat-surviving,
+  refractory sample canister splashes down; Andrew's ROV crew recovers it
+  from the seafloor. He reads the impossible data, understands exactly what
+  it implies, and when Houston orders the burial he complies, choosing his
+  own survival and corporate loyalty over the alarm. He saves the raw data
+  to an external drive as a private crutch while deleting it from the
+  official report. Emory is the warning from inside; Andrew is the cover-up
+  from below. Same corporate crime, opposite moral choice.
+- **Internal wound:** Eighteen years of managing his conscience by strict
+  adherence to procedure. Protocol has always been the thing that let him
+  sleep, right up until protocol orders him to do the wrong thing, and then
+  the machine he trusted to carry the moral weight simply hands it back.
+- **Lie he believes vs. truth he needs:** *Lie:* if he follows the
+  procedure exactly, the moral weight belongs to the procedure and not to
+  him. *Truth:* the external-drive save proves he already knows the choice
+  is his, and no chain of command absolves the man who pushes delete.
+- **Voice signature:**
+  - Terse, authoritative, heavy on procedure. Manages others' panic by
+    redirecting it into tasks: "Write your full methodology into your
+    log."
+  - Reads the subtext of every corporate directive. "Classified at the
+    corporate level" means liability exposure, and he knows it instantly.
+  - Lies easily to outsiders (Corrales) with plausible jargon ("standard
+    outgassing"), but never to himself.
+  - **Argues** by using procedure as a weapon to shut down dissent. When
+    his technician Vasquez pushes back on ethics, he doesn't debate ethics;
+    he cites chain of command, escalation paths, classification levels.
+    Asserts dominance through silence, eye contact, and rank: "I know what
+    our obligations are."
+  - **Institutional fluency:** where Emory navigates the system to subvert
+    it, Andrew navigates it to *survive*. He knows the external drive is
+    only a crutch to feel better about deleting the record.
+  - **Never says:** doesn't voice fears to his crew; doesn't admit Houston
+    will bury the data until they do; never apologizes for pulling rank.
+  - **Under stress:** patience frays, language turns sharply imperative. He
+    stops answering questions and starts issuing logging directives ("The
+    tool is fine. Log all three values"). The more the data terrifies him,
+    the more rigidly he clings to reporting protocol. At the extreme he
+    compartmentalizes physically: staring at a wall, letting coffee go
+    cold, lying awake in the dark.
+- **Image system:** (1) deep-sea ROV work and hydrostatic pressure: the
+  crush at depth, the tether, sonar returns, the abyssal dark; (2)
+  corporate procedure and chain of command: the log, the escalation path,
+  the classification level; (3) chronic fatigue in the body: cold coffee,
+  aching eyes, the weight of a long shift. His figures come from the
+  pressure below and the paperwork above.
+- **Key relationships:** Vasquez (his technician, the conscience he
+  overrules); Houston / Wainwright command (the voice that orders the
+  burial); Corrales (the outsider he lies to smoothly).
+- **Arc:** A man who lets procedure hold his conscience into a man who
+  deletes the record with his own hand and keeps the copy he can't use, and
+  knows the difference.
+
+---
+
+## Logan Moore — "The Canary" (Rappel-attack crewman)
+
+- **Age / role / faction:** 29, Canadian, young for the work and aware of
+  it. Wildfire crew based near Slave Lake, Alberta: a rappel and helitack
+  attack crewman, the discipline Alberta actually runs (the American press
+  and old habit call the whole trade "smokejumping," and so does he, half
+  the time). First responder to the ground-zero fire in the boreal forest.
+- **Narrative role:** The canary in the coal mine. He meets ML as a
+  fire-behavior anomaly before anyone can name it, applies exactly the
+  right competence to the wrong problem, and dies doing his job correctly.
+  His chapter puts the threat on the ground before the scientists have a
+  framework for it.
+- **Internal wound:** Not a wound in the classic sense. His gap is
+  confidence built from training rather than from survived failure: the
+  veteran's skepticism is the one tool he doesn't have, and that gap kills
+  him. Every fire problem in his life has yielded to getting closer and
+  looking harder. This one won't, and he has no reason to believe that.
+- **Lie he believes vs. truth he needs:** *Lie:* every fire problem yields
+  to closer examination and correct technique. *Truth (he never reaches
+  it):* the framework itself can be wrong, and some problems punish the man
+  who closes distance to confirm. The tragedy is his consistency.
+- **Voice signature:**
+  - Canadian cadence, measured, flat affect, built on understatement.
+    Things are "not right" when they're alarming; "that's not great" is his
+    ceiling for concern spoken aloud. "Yeah," "for sure," sentences left to
+    trail.
+  - In the field, jargon-dense (fire behavior, radio protocol, crew
+    shorthand): precision, not performance. Short sentences when working,
+    longer sentences when not. Radio protocol bleeds into ordinary speech.
+  - Dark humor, dry and understated: a flat observation, not a punchline,
+    and half the crew won't catch it.
+  - Reports what he sees, factual and sequential, no interpretation until
+    the data forces it, and even then framed as a question up the chain,
+    not a conclusion. Reports anomalies because it's protocol, not bravery.
+  - **Never says:** doesn't speculate aloud about what he can't name;
+    doesn't voice fear (he acts it out instead, tightening the radio loop,
+    flagging the anomaly, closing distance); doesn't editorialize or
+    moralize. He describes.
+  - **Under stress:** radio protocol tightens further, sentences strip to
+    call signs and data points. He begins repeating observations, not from
+    panic but because the data won't resolve and naming it again is the
+    only tool left. His final transmissions should read like a man trying
+    to make a measurement make sense, not a man who knows he's dying.
+- **Image system:** (1) fire behavior: the flank, spotting, fuel load, the
+  head of the fire, the way it should move and the way it doesn't; (2)
+  aviation and radio protocol: the drop, the loop, call signs, the check;
+  (3) the boreal forest and its weather: wind, muskeg, black spruce, ash.
+  His figures come from fire and from the sky he drops out of.
+- **Key relationships:** his crew and jump partner (shorthand, trust, the
+  loop); dispatch on the radio; the fire itself, which he reads like a face
+  and misreads fatally.
+- **Arc:** A confident young man certain that closer is always better into a
+  body on the ground who never learns the framework failed him. Start state
+  to end state inside a single movement.
+
+---
+
+## Supporting characters
+
+### Sam Combs-Cruz — the stakes
+Age **11**. Clay and Ligaya's son; lives with Ligaya, co-parented at a
+distance. Sporadic contact with Clay is the wound in their arrangement and
+the engine of Clay's crisis drive. Old enough to notice the yellowing
+fields and the adults not answering, young enough to be genuinely
+endangered. Not a prop: he asks the questions that make Clay's calm crack.
+
+### Maricel Cruz — the composure-breaker
+Ligaya's mother, emigrated from the Philippines, alive throughout, close
+ties to the Visayas. As ML spreads globally, she calls about crops failing
+back home, and her calls are the one reliable thing that breaks Ligaya's
+executive composure. She reaches for Filipino in emotion; Ligaya answers
+in the same register without deciding to.
+
+### Yeh — Emory's foil
+Kestrel-7 command track; took the title Emory refused. Institutionally
+loyal by temperament, not villainy, which makes the friction real: Yeh
+believes in the chain that Emory is about to step outside of. The one
+person Emory asks genuine questions of. (Give a warm competence under the
+command polish; Yeh is the road Emory didn't take, not a foil to sneer at.)
+
+### Nadia Vasquez — Andrew's conscience
+ROV/sonar technician on Andrew's crew. Pushes back ethically when the
+burial order comes; the person Andrew overrules with rank instead of
+argument. Younger, still believes the record is supposed to mean
+something. She is what Andrew was eighteen years ago.
+
+### Renata Corrales — the outsider lied to
+External contact (maritime safety / regulatory interface) to whom Andrew
+feeds smooth, plausible jargon ("standard outgassing") to keep the
+recovery quiet. Competent enough to be dangerous if she ever pulls the
+thread, which is the point of the tension.
+
+### Marek Sobol — the relay
+Retired telecom hand on a prairie acreage who listens to space-station
+downlinks as a hobby (a real, unglamorous pursuit). He catches Emory's
+two-watt burst, doesn't fully understand it, and relays it to Ligaya. On
+the page for exactly as long as the signal needs a human carrier: the
+fragile hinge between Emory's last act and the people who can act on it.
+
+---
+
+## Per-character voice notes
+
+*(This section is mirrored into `style_guide.md` Section 9 for the
+polisher; the canonical enforcement copy lives there.)*

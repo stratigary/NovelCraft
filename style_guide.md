@@ -379,7 +379,110 @@ Before finalizing the character roster in `01_World_Bible/characters.md`:
 
 ## 9. Per-character voice notes
 
-(Populated by `/plan` from the character roster.)
+*(Populated by `/plan`. The polisher enforces these. Each POV's figurative
+language must be drawn from that character's image-system domains, never a
+generic pool.)*
+
+### Clay Combs (POV) — the Agronomist
+- Midwestern plain speech under academic vocabulary; code-switches
+  technical-with-colleagues, direct-with-everyone.
+- Concrete data over abstraction: "the pH in the top six inches dropped
+  another point," never "the situation is deteriorating." The data is the
+  statement.
+- Makes observations, not rhetorical questions. Lets a pause sit after a
+  point (done, not waiting for approval).
+- Never: urgency-coded phrases ("we have to act now," "there's no time"),
+  corporate abstraction, catastrophizing aloud.
+- Under stress: sentences shorten, go declarative, strip to bone. Truly
+  frightened (Sam): names what he sees in sequence to steady himself. Fear
+  reads *through* the calm.
+- **Image domains:** soil/fungal networks (hyphae, root tips, pH, water
+  table); field station and working ground (augers, core samples, tile
+  drainage, the season); the childhood leaching mine (tailings, dead
+  water, the orange line on a creek bank). Metaphors come from under the
+  ground, never above it.
+
+### Ligaya Cruz (POV) — the Geneticist
+- Faster than Clay; thinks ahead of her own speech. Three modes:
+  Corporate (structured, strategic), Scientific ("indicates," no hedging),
+  Personal (warm, abrupt, vernacular).
+- Code-switches to Filipino unconsciously, in emotion or in precision when
+  English won't carry the weight. Another register, not a dramatic tell.
+- Uses people's names; notices who's in a room; asks direct questions
+  (Clay's inverse).
+- Never: public self-doubt, ecological romanticism, deferring before she's
+  said her piece.
+- Under stress: warmth switches off, corporate shorthand for full
+  sentences. Under pushback gets *sharper*, not quieter. A Maricel call
+  breaks through, and the language then isn't always English. Bedrock
+  image: two villages, one typhoon, one outcome.
+- **Image domains:** genetics/molecular biology (sequence, selection,
+  expression, the seed); the Visayas typhoon and rice paddies (flood, the
+  dike, the harvest that came or didn't); corporate logistics (the
+  license, the pipeline, who eats). Figures come from engineered life and
+  from water rising.
+
+### Emory Hayes (POV) — the Station Engineer
+- Extremely economical: fewest words carrying necessary info, no filler,
+  no hedging. Technical precision ("0.8 kPa over fourteen hours"). Volunteers
+  data, not interpretation. Procedural language everywhere.
+- Doesn't argue; presents data and lets it sit (sometimes physically).
+  Escalates through the system, never verbally.
+- Never: speculation aloud (only in the log, in defensible language),
+  accusations, "I think"/"I believe" professionally, direct fear.
+- Under stress: strips further; hands need work, so she cleans/rechecks
+  and knows it. Trades swear surfaces at deepest compression, but more often
+  it's the *suppression* (breath through the nose, jaw set, word not said).
+  **The tell: when Emory is almost swearing, it's worse than anything she's
+  said aloud.** Deepest stress: thinks in timelines ("entry interface
+  ninety to one hundred twelve minutes"). She sequences, doesn't spiral.
+- **Image domains:** station mechanical systems (pressure differentials,
+  seals, alert tones by ear, torque at spec); the trades and machining
+  (tolerances, a stripped thread, a bolt past yield); orbital mechanics
+  (entry interface, delta-v, the descending clock).
+
+### Andrew Williams (POV) — the Company Man
+- Terse, authoritative, procedure-heavy. Manages panic by redirecting into
+  tasks ("Write your full methodology into your log").
+- Reads corporate subtext instantly ("Classified at the corporate level" =
+  liability). Lies smoothly to outsiders with plausible jargon; never to
+  himself.
+- Argues with procedure as a weapon: chain of command, escalation paths,
+  classification levels. Dominance through silence, eye contact, rank ("I
+  know what our obligations are").
+- Never: fears voiced to crew, admitting the burial before it's ordered,
+  apologizing for pulling rank.
+- Under stress: patience frays, language sharply imperative; stops
+  answering, issues logging directives ("The tool is fine. Log all three
+  values"). More terror, more rigid protocol. Extreme: compartmentalizes
+  physically (staring at a wall, cold coffee, lying awake).
+- **Image domains:** deep-sea ROV work and hydrostatic pressure (the crush
+  at depth, the tether, sonar returns, abyssal dark); corporate procedure
+  (the log, the escalation path, the classification level); chronic fatigue
+  in the body (cold coffee, aching eyes, the long shift).
+
+### Logan Moore (POV, dies in the opening movement) — the Canary
+- Canadian cadence, flat affect, understatement: "not right" for alarming,
+  "that's not great" as the ceiling. "Yeah," "for sure," trailing
+  sentences. Field jargon dense and precise, not performed. Short sentences
+  working, longer sentences not. Radio protocol bleeds into speech.
+- Dark humor dry and flat, not a punchline; half the crew misses it.
+- Reports factually and sequentially, no interpretation until forced, then
+  framed as a question up the chain. Reports anomalies from protocol, not
+  bravery.
+- Never: speculating aloud about the unnameable, voicing fear (acts it
+  instead), editorializing.
+- Under stress: radio protocol tightens to call signs and data points;
+  repeats observations because the data won't resolve. Final transmissions
+  read like a man trying to make a measurement make sense.
+- **Image domains:** fire behavior (the flank, spotting, fuel load, the
+  head of the fire); aviation and radio protocol (the drop, the loop, call
+  signs, the check); the boreal forest and its weather (wind, muskeg,
+  black spruce, ash).
+
+*(Non-POV supporting cast take dialogue voice from their profiles in
+`world/characters.md`; only the five POVs carry narrated interiority and
+image systems.)*
 
 ## 10. Genre conventions
 
