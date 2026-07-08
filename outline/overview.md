@@ -11,7 +11,9 @@ breathe. There are exactly 34 stub files in `outline/chapters/`.
 **Can they stop it?** — asked and believed for seventeen chapters, then
 revealed at the midpoint to be the wrong question. It becomes: **when you
 cannot win, what do you save, and what does saving it cost?** The answer
-the book lands on is *no, not fully*.
+the book lands on is *no, not fully* — **contained, not cured** (Crichton
+register): the loss is permanent and bounded, but the ending turns forward,
+with the threat boxed and humanity learning to live alongside it.
 
 ## Thematic argument (never stated in prose)
 
@@ -22,9 +24,10 @@ connection that is forced, chosen, and paid for.
 ## Act structure (four movements over a three-act spine)
 
 - **ACT I — The Breach (ch 1-9).** Orbital breach → terrestrial. The
-  front-loaded five-POV mosaic. Logan dies at ground zero (ch 6); Emory
-  dies in the deorbit her warning triggered (ch 8), the same event as
-  Andrew's recovery of the canister (ch 9).
+  front-loaded five-POV mosaic. Logan dies at ground zero (ch 3, a single
+  chapter); Clay's co-lead beat lands again at ch 6 so the leads are planted
+  before ch 11; Emory dies in the deorbit her warning triggered (ch 8), the
+  same event as Andrew's recovery of the canister (ch 9).
 - **ACT II — The Spread & the False Victory (ch 10-18).** Ground zero →
   the Corn Belt. Andrew buries the truth (ch 10); Clay reconstructs it
   from the soil up (ch 11-18). Both survival strategies appear to win.
@@ -47,11 +50,12 @@ worse; Ligaya confirms the phosphorus kill.
    failsafe that jettisons the lab module takes a colleague with it.
 2. Clay reads severance in the soil and estrangement in his son, with
    Canadian smoke on the northern horizon.
-3. The ground-zero fire won't move the way fire is supposed to move.
+3. The ground-zero fire won't move the way fire is supposed to move, and
+   the man who closes in to see why doesn't come back.
 4. Ligaya catches Wainwright hiding something and decides not to look.
 5. The man who will bury the evidence is put in position before it falls.
-6. Logan closes distance to make the measurement make sense, and it kills
-   him.
+6. The smoke reaches Clay's Iowa — ordinary, overhead, carrying what no one
+   can see — and his son is a phone call he can't finish.
 7. Emory finds the one antenna outside the lockdown and learns the record
    was never on her side.
 8. The burst goes out; Wainwright deorbits the crew to bury it; Emory

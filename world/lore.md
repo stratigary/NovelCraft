@@ -19,11 +19,13 @@ orbital extraction is where the serious material-science money went.
 Compute is still physically bound to silicon: denser, faster, more
 autonomous than today, but heat-bound, water-hungry, and stubbornly
 terrestrial. Automation is pervasive and competent, and it still fails in
-tactile, thankless ways: mesh sensor faults, drifting sensor-fusion that
-needs constant ground-truthing, fabricator hotends that clog, filters gray
-with smoke. The grid is a patchwork of brownouts and deferred maintenance,
-so the places that matter run on decentralized solar and battery banks
-someone has to clean, calibrate, and swear at.
+tactile, thankless ways. The one failure mode that is load-bearing for the
+plot: **drifting sensor-fusion that needs constant ground-truthing.** It is
+why Clay's early soil anomaly is dismissed by his colleagues as calibration
+drift (ch 11) — the disbelief mechanism that lets the world not believe him
+until it's too late. (General near-future "frayed grid" atmosphere — rolling
+brownouts, decentralized solar, deferred infrastructure — is deliberately
+kept out; it doesn't earn its page space and pulls focus from the soil.)
 
 The Corn Belt runs on heavy autonomous ag machinery, strip-till
 applicators steering off sensor-fusion that wanders out of calibration.
@@ -160,14 +162,36 @@ rivers that carried Canadian fire into the American Midwest in the 2020s
 carry ML south. Spores ride the smoke, settle, and wait for the next
 fire, the next flush of heat and water and liberated metal, to germinate.
 
+**Pace and scale (how collapse can be fast without cheating the biology).**
+Distinguish two collapses. *Soil colonization* is slow and patchy — the
+organism does not physically blanket a continent's topsoil in a season, and
+it doesn't need to. *Food-system collapse* outruns the biology because
+human systems are brittle: regional loss in a few hard-hit corridors, plus
+panic, price shocks, hoarding, and fragile supply chains, is enough to tip
+the continental food math long before ML is everywhere. This keeps the fast,
+propulsive collapse plausible (systems cascade, not miracle spread) and is
+the more Crichton failure mode anyway. **Always render the collapse
+refracted through a POV character's immediate, concrete experience** —
+Maricel's calls about the Visayas failing, Clay watching one specific county
+go, Sam's unit mobilized *because* the math broke — never as an omniscient
+news montage. Keep the apocalypse the size of a phone call.
+
 ## Factions and institutions
 
 **Wainwright Industries.** Material-science megacorp, desperate for an
 answer to the global rare-earth and metal shortage. ML's bio-mining
-looked like the answer. After the orbital breach, Wainwright pivots hard
-into a ruthless institutional cover-up aimed at limiting legal liability:
-lock out crew comms, deorbit the evidence, bury the recovered sample,
-control the narrative.
+looked like the answer. After the orbital breach, the response is not a
+premeditated cover-up but **a containment decision that curdles.** Arthur
+Wainwright's first call — deorbit the breached module and sterilize the
+crew — is a partly-defensible biosecurity response to an uncontainable
+mirror organism, made in an emergency with incomplete information. It is
+also the act that destroys the evidence and kills the crew, and Arthur
+never separates the safety logic from the liability logic. Every step after
+(lock out crew comms, deorbit the evidence, bury the recovered sample,
+control the narrative) is the company protecting that first irreversible
+decision — sunk-cost institutional panic, driven from the top by a founder
+who believes he is the only one who will make the hard calls to keep a
+world-critical company alive. Ruthless in effect, frightened in origin.
 
 **Titan Agronomics.** Wainwright's ag-tech subsidiary, holding a large
 share of the world's seed supply. Titan is tasked with engineering crops
@@ -208,6 +232,12 @@ seeing the truth would force her to walk away from it.
   does that question have a survivable answer for the people in the
   collapse?
 
-*Tone note for downstream: this book does not end clean. Large patches of
-Earth's fertile soil finish the story permanently locked and unusable. The
-late-book fight is containment and triage, not cure.*
+*Tone note for downstream: the ending is **contained, not cured** (Crichton
+register). The loss is real, bounded, and permanent — large patches of
+Earth's fertile soil finish the story phosphorus-locked and unusable on
+human timescales, and no cure is coming. But the trajectory closes forward,
+not down: the organism is boxed by the germination-floor firebreak, held
+ground behind the Line stays productive, and humanity has learned to live
+alongside the threat. The late-book fight is containment and triage, not
+cure — and triage is an active choice people make and live with (which land
+to defend, which to abandon), not a tragedy that merely happens to them.*

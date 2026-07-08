@@ -32,12 +32,21 @@ newly enlisted).
   living soil had intact fungal webs, dead patches were severed by metals.
   He has never stopped seeing the same severance in a hollowed-out rural
   town. Connection is the thing he trusts and the thing he keeps watching
-  die.
+  die. The severance he can't forgive is the one he chose to read as
+  abandonment: years ago Ligaya took the Titan offer and moved the family
+  out of Iowa, and he stayed for the slow academic soil work and called her
+  move "selling out." In his cosmology, leaving the roots *is* severing the
+  network — so he experienced her departure as her choosing the work over
+  him, and he has never granted that her reason was legitimate.
 - **Lie he believes vs. truth he needs:** *Lie:* if you are patient enough
   and right enough, the network heals itself and being correct is its own
   sufficient act. *Truth:* some severances don't wait for the long game,
   and refusing to force the moment is itself a choice with a body count,
-  including, nearly, his son's.
+  including, nearly, his son's. The truth also has a second face he owes
+  Ligaya: calling her move "selling out" was him refusing to see her wound
+  as real; her going to Titan to feed people at scale was, by her own
+  lights, the most principled thing she ever did, and his Rehab faith was
+  never the only legitimate one.
 - **Philosophy ("Rehab"):** Fix the soil, trust the network, play the long
   game. The ecosystem is smarter than any single organism.
 - **Voice signature:**
@@ -61,13 +70,20 @@ newly enlisted).
   season; (3) the leaching mine of his childhood: tailings, dead water,
   the orange line on a creek bank. His metaphors come from under the
   ground, never above it.
-- **Key relationships:** Ligaya (former partner, the Rehab vs. Triage
-  divide, now co-parents of an adult who left them both); Sam (estranged
-  adult son, enlisted, the stakes, the severed connection made literal);
-  colleagues at the field station who dismiss the early anomaly.
+- **Key relationships:** Ligaya (former partner; loved her in grad school;
+  the marriage broke over the Iowa-vs-Titan move, which each read as the
+  other rejecting their deepest value; the Rehab vs. Triage divide is the
+  displacement of that personal wound, now co-parents of an adult who left
+  them both); Sam (estranged adult son, enlisted, the stakes, the severed
+  connection made literal; Sam was the child they fought over, and reads
+  Clay's habit of reaching for data instead of feeling as the father
+  choosing the academic over the parent); colleagues at the field station
+  who dismiss the early anomaly.
 - **Arc:** A man who trusts the long game into a man who accepts that
   connection sometimes has to be forced, and forces it, to reach a son who
-  chose distance from him and is now in a soldier's danger.
+  chose distance from him and is now in a soldier's danger — and who, in
+  the synthesis, finally grants that Ligaya's faith was legitimate all
+  along.
 
 ---
 
@@ -85,7 +101,13 @@ newly enlisted).
   in the Visayas. The next village recovered faster because it grew GM
   flood-resistant rice. One village ate; one didn't. She took the megacorp
   job knowing exactly what it was, trading moral purity for practical
-  impact, and she carries the receipt.
+  impact, and she carries the receipt. Taking the Titan offer meant moving
+  the family out of Iowa and away from Clay's slow academic soil work — and
+  when he called it "selling out," what she heard was that the man she loved
+  would never respect the one thing that drives her whole life: getting to
+  the people who would otherwise starve while purists wait. She left, in
+  part, because staying meant being called a sellout for trying to feed the
+  world.
 - **Lie she believes vs. truth she needs:** *Lie:* not looking is not the
   same as being complicit, and the cost she pays to stay effective, the
   questions she chooses not to ask Titan, is the price of feeding anyone at
@@ -123,15 +145,20 @@ newly enlisted).
   didn't; (3) corporate logistics and supply: the license, the pipeline,
   who eats and who doesn't. Her figures come from engineered life and from
   water rising.
-- **Key relationships:** Clay (former partner, the argument that is really
-  about who they each are); Sam (adult son, enlisted, who chose a path
-  outside both her lab and Clay's soil, a distance she reads partly as
-  verdict); Maricel (mother, the call that breaks her composure); Wainwright
+- **Key relationships:** Clay (former partner; loved him in grad school;
+  the marriage broke over the move to Titan, which he framed as selling out
+  and she experienced as him refusing to honor her mission; the argument
+  that is really about who they each are); Sam (adult son, enlisted, who
+  chose a path outside both her lab and Clay's soil, a distance she reads
+  partly as verdict; the child she and Clay fought over when the family
+  split); Maricel (mother, the call that breaks her composure); Wainwright
   leadership (who keep her useful, and whom she keeps herself from
   questioning too closely).
 - **Arc:** A woman certain that the engineered seed is the answer into a
   woman who understands what her answer can't replace, and who spends her
-  fluency to force the truth into the open.
+  fluency to force the truth into the open — and who, in the synthesis,
+  is finally granted (and grants herself) that her faith was never selling
+  out.
 
 ---
 
@@ -302,8 +329,10 @@ newly enlisted).
 - **Narrative role:** The canary in the coal mine. He meets ML as a
   fire-behavior anomaly before anyone can name it, applies exactly the
   right competence to the wrong problem, and dies doing his job correctly.
-  His chapter puts the threat on the ground before the scientists have a
-  framework for it.
+  His **single chapter (ch 3)** puts the threat on the ground before the
+  scientists have a framework for it: he is introduced, reads the anomaly,
+  closes distance, and dies inside one chapter, so the front-load stays
+  lean and the loop Clay closes at ch 34 traces back to one clean image.
 - **Internal wound:** Not a wound in the classic sense. His gap is
   confidence built from training rather than from survived failure: the
   veteran's skepticism is the one tool he doesn't have, and that gap kills
@@ -357,14 +386,24 @@ Clay and Ligaya's son, and deliberately gone from both their worlds: he
 chose a uniform over his father's soil and his mother's lab, a path that
 belongs to neither of them. Not the child in the house anymore but an
 estranged adult who left, and that leaving is its own severed network, the
-family version of the thing Clay studies. As the crisis widens he may be
-stationed or deployed near a response zone, which turns Clay's "get to my
-son" into a real geography and seeds a possible late-book military
-containment thread (a quarantine or intervention operation) with Sam as the
-tie-in. Not a prop: when he does speak to either parent, he asks the
-questions that make Clay's calm crack and reads Ligaya's certainty as the
-thing he left. **Seeded, not committed:** hold the military-intervention
-thread as an option for Job B to place or drop.
+family version of the thing Clay studies. His grievance is specific, not
+generic teen distance: he was the child his parents fought over when the
+family split over the Iowa-vs-Titan move, and he enlisted to refuse being
+either parent's proof — he chose a life that is neither the soil nor the
+lab so that neither of them could claim him as the verdict. As the crisis
+widens he is deployed near a response zone, turning Clay's "get to my son"
+into a real geography; the late-book military containment/quarantine thread
+is **committed**, with Sam as the tie-in and the reconciliation happening
+through shared competent labor on the Line, not a talky heart-to-heart
+(connection through working the ground together is truer to Clay's voice).
+
+**Must be a person on the page early, not a concept.** He appears live in
+Act I: a short, clipped call with Clay (ch 2) where he is *right about his
+father out loud* — he names that Clay reaches for soil data instead of
+talking to him, being the academic instead of the parent — and a
+refracted beat against Ligaya (ch 4/12) that contrasts with the Maricel
+calls. When he speaks to either parent, he asks the questions that make
+Clay's calm crack and reads Ligaya's certainty as the thing he left.
 
 ### Maricel Cruz — the composure-breaker
 Ligaya's mother, emigrated from the Philippines, alive throughout, close
@@ -401,13 +440,26 @@ fragile hinge between Emory's last act and the people who can act on it.
 
 ### Arthur Wainwright — the founder
 Founder and CEO of Wainwright Industries, and Andrew's personal mentor.
-The human face of the cover-up: not a cartoon villain but a man who built
-the company from nothing, who genuinely believes hard people make the hard
-calls that keep the world running, and who orders the deorbit and the
-burial as, in his own frame, the responsible thing. His personal
+**A panicking founder, never a cartoon villain.** The cover-up is not a
+scheme he executes; it is a containment decision that curdles. His first
+move — deorbit and sterilize the breached module — is made in a genuine
+emergency with incomplete information and is *partly defensible*: an
+uncontainable mirror organism really is a planetary biosecurity threat.
+The horror is that the same act destroys the evidence and kills the crew,
+and he never separates the safety logic from the liability logic in his own
+head. Every step after is him protecting that first irreversible decision:
+sunk-cost morality, not villainy. He built the company from nothing and
+genuinely believes Wainwright's metal work is load-bearing for a
+resource-starved world, and that he is the only one who will make the hard
+calls to keep it alive — the founder's disease. The tell that he is
+frightened rather than scheming: he reaches for *personal loyalty* (Andrew)
+instead of institutional power, because a schemer uses systems and a scared
+man reaches for the person he trusts. His warmth toward Andrew is real
+*and* it is manipulation, and he cannot fully tell them apart. His
 relationship with Andrew is the lever the whole cover-up rides on, and the
-cost of any Andrew redemption is measured against betraying him. Warm and
-convincing up close, which is what makes him dangerous.
+cost of Andrew's confession is that it betrays a frightened old man who was
+good to him and was not entirely wrong. Warm and convincing up close, which
+is what makes him dangerous.
 
 ---
 

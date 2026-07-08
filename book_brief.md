@@ -62,9 +62,11 @@ On proto-Earth, before the Theia impact 4.5 billion years ago, simple life evolv
 
 - Accessible hard sci-fi in the Weir/Crichton register: science serves the story, never lectures the reader
 - No info-dump monologues; trust the reader to assemble meaning from evidence
-- No dream sequences; flashbacks permitted when earned
+- No dream sequences; no flashbacks — strict chronology; backstory arrives through present observation and pressure
 - The mirror life's threat mechanism is nitrogen lockup causing agricultural collapse, not direct human harm (at first)
 - The chirality concept (D-amino acids, achiral survival structures, metalloenzyme dormancy) is the scientific backbone
-- Clay and Ligaya's Rehab vs. Triage philosophical divide is the human spine of the book
-- Sam (age 10-12), their son, is the personal stakes engine
-- L/L initial collision (Ligaya/Logan) accepted; Logan dies early enough to mitigate reader confusion
+- Clay and Ligaya's Rehab vs. Triage philosophical divide is the human spine of the book. It is NOT symmetrical-hero-vs-sellout: both faiths are legitimate and both are insufficient, and the ending synthesizes rather than crowns one. Their split is a concrete event — Ligaya took the Titan job and moved the family out of Iowa; Clay stayed for academic soil work and called the move "selling out." Each experienced the other's deepest value as a personal rejection: she heard that he'd never respect her mission to actually feed people at scale (her typhoon wound); he experienced her leaving as choosing the work over the roots, i.e. severing the network (his mine/hollowed-town wound). Neither is the villain. Sam was the child they fought over.
+- **The ending is contained, not cured** (Crichton register): the loss is real, bounded, and permanent — the dead zones behind the Line stay dead on human timescales — but the trajectory closes forward. The organism is boxed by the germination-floor firebreak, held ground stays productive, and humanity has learned to live alongside the threat. Triage is an active choice people live with, not a tragedy that merely happens to them.
+- **The cover-up is a panicking founder, not a cartoon villain.** Arthur Wainwright's first move (deorbit/sterilize the module) is a partly-defensible biosecurity call made in a real emergency; every later step is him protecting that irreversible decision (sunk-cost morality). He genuinely believes Wainwright's metal work is load-bearing for the world and that only he will make the hard calls to keep it alive. He reaches for personal loyalty (Andrew) instead of institutional power because a frightened man reaches for the person he trusts.
+- Sam (age 20, newly enlisted), their son, is the personal stakes engine. He must be a person on the page early (live scenes in Act I), not a concept discussed by his parents until the late reconciliation.
+- L/L initial collision (Ligaya/Logan) accepted; Logan dies early enough to mitigate reader confusion (single chapter, ch 3)

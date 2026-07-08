@@ -60,8 +60,9 @@ order of magnitude. The midpoint reversal falls at the Act II/III seam
 
 - **ACT I — The Breach (ch 1-9): orbital breach → terrestrial.** The
   front-loaded mosaic. All five POVs establish one organism nobody has
-  named, from orbit, sea, fire, and soil. Logan dies at ground zero (ch
-  6). Emory dies in the deorbit her own warning triggered (ch 8), which
+  named, from orbit, sea, fire, and soil. Logan dies at ground zero (ch 3,
+  a single chapter). Emory dies in the deorbit her own warning triggered
+  (ch 8), which
   is the *same event* as Andrew's recovery of the canister (ch 9), seen
   from two POVs. Ends with the evidence on the seafloor in the hands of
   the one man who will bury it, and the organism loose in the boreal
@@ -106,12 +107,15 @@ three survivors who carry the back half. The narrowing is the theme: the
 network holds with fewer nodes.
 
 - **Emory (orbit)** — ch 1, 7, 8. The warning from inside. Dies ch 8.
-- **Logan (fire)** — ch 3, 6. The canary on the ground. Dies ch 6.
+- **Logan (fire)** — ch 3. The canary on the ground. Introduced and dies in
+  a single chapter (ch 3), keeping the front-load lean.
 - **Andrew (sea)** — ch 5, 9, 10, 14, 17, 23, 24, 25, 33. The cover-up
   from below, threading between the two leads; the causally load-bearing
   redemption.
-- **Clay (soil)** — ch 2, 11, 13, 16, 19, 21, 26, 28, 29, 31, 32, 34.
-  Co-lead, the Rehab spine and the emotional through-line.
+- **Clay (soil)** — ch 2, 6, 11, 13, 16, 19, 21, 26, 28, 29, 31, 32, 34.
+  Co-lead, the Rehab spine and the emotional through-line. The added ch 6
+  beat lands the co-lead a second time inside Act I so the reader knows
+  whose book this is before ch 11.
 - **Ligaya (lab)** — ch 4, 12, 15, 18, 20, 22, 25, 27, 30. Co-lead, the
   Triage spine and the engine of the Confession.
 
@@ -134,7 +138,7 @@ what the reader already knows and he doesn't.
 2. The refractory dormancy shell survives reentry (its whole function) →
    the module lands intact in the boreal forest near Slave Lake → the
    spores germinate in the wet, ash-rich soil of a wildfire burn (heat +
-   water + liberated metal, all three) (ch 3, 6).
+   water + liberated metal, all three) (ch 3).
 3. Emory reconstructs the breach from station telemetry, hits the
    software lockdown, and reaches the one antenna outside its scope via
    EVA → her burst transmission gets the warning out AND is detected by
@@ -236,29 +240,52 @@ This midpoint reverses *direction*.
   vanadium/iron switch → phosphorus lockup → germination-floor firebreak.
   Every rule from the world bible is honored and delivered through a
   character solving a problem, never a lecture.
-- **The cover-up (Andrew thread).** Recovery → burial → the kept drive →
-  Corrales and Vasquez pressure → Arthur's personal loyalty → the
-  Confession → suppression breaks → government response. Converges into
-  the containment thread: without Andrew's drive, no Line.
-- **The warning (Emory thread), continued by Marek.** Burst transmission
-  → Marek catches and relays it to Ligaya → dormant clue → Ligaya traces
-  it back at ch 22 and it becomes the lever that forces the Confession.
-  Emory's death buys the thread that, chapters later, breaks the cover-up.
-- **Rehab vs. Triage (the human spine).** Clay (heal the network) and
-  Ligaya (engineer past it) collide at ch 15, both taste false victory at
-  ch 18, both are invalidated at ch 19-20, and synthesize at ch 27-30
-  (the line needs the seed; the seed needs the line). Every major turn
-  pressures this divide.
-- **Sam (the stakes engine).** Estrangement established ch 2/15 →
-  mobilization ch 21 → deployed to the line ch 26 → forced reconciliation
-  ch 29 → fought-through together at the climax ch 31. The family's
-  severed network is the personal-scale version of the soil's, and it is
-  the one Clay is finally able to force back into contact.
+- **The cover-up (Andrew thread).** Not a premeditated scheme but a
+  containment decision that curdles: Arthur's first call (deorbit/sterilize)
+  is a partly-defensible biosecurity response that also destroys the
+  evidence, and every step after protects that irreversible decision
+  (sunk-cost panic). Recovery → burial → the kept drive → Corrales and
+  Vasquez pressure → Arthur's personal loyalty (a frightened founder
+  reaching for the person he trusts, not institutional power) → the
+  Confession → suppression breaks → government response. Converges into the
+  containment thread: without Andrew's drive, no Line. Andrew's betrayal
+  costs more because Arthur was good to him and was not entirely wrong.
+- **The warning (Emory thread), continued by Marek.** Burst transmission →
+  Marek catches it and it funnels to Ligaya for a plausible reason
+  (Wainwright telemetry markers in the fragment + a real prairie/ag or
+  Maricel connection, not luck) → dormant clue → at ch 22 it *corroborates*
+  what Ligaya cracks from her own buried ch-4 knowledge and guilt; it is not
+  the load-bearing lever. Its second, larger payoff: reconstructing who
+  Emory was humanizes the dead sender and pays back the reader's Act I
+  investment. Emory's death still buys the thread that, chapters later,
+  helps break the cover-up.
+- **Rehab vs. Triage (the human spine).** Not symmetrical-hero-vs-sellout:
+  both faiths are legitimate and both insufficient. The divide is the
+  displacement of a concrete personal wound — Ligaya took the Titan job and
+  moved the family out of Iowa; Clay stayed for slow academic soil work and
+  called it "selling out"; each experienced the other's deepest value as a
+  personal rejection (her mission to feed people at scale; his refusal to
+  sever the roots). Clay (heal the network) and Ligaya (engineer past it)
+  collide at ch 15, both taste false victory at ch 18, both are invalidated
+  at ch 19-20, and synthesize at ch 27-30 (the line needs the seed; the seed
+  needs the line) — the synthesis is also each finally granting the other's
+  faith was legitimate. Every major turn pressures this divide.
+- **Sam (the stakes engine).** Live on the page early (a clipped call with
+  Clay at ch 2 where he is right about his father; refracted against Ligaya
+  at ch 4) so he is a person before he is a stake → estrangement deepened
+  ch 6/15 → mobilization ch 21 → deployed to the line ch 26 → forced
+  reconciliation ch 29 (through shared labor on the Line, not a talky
+  heart-to-heart) → fought-through together at the climax ch 31. His
+  grievance is specific: he was the child his parents fought over in the
+  Iowa-vs-Titan split, and enlisting is his refusal to be either parent's
+  proof. The military-containment thread is committed. The family's severed
+  network is the personal-scale version of the soil's, and it is the one
+  Clay is finally able to force back into contact.
 - **The loop (Logan → Clay).** Logan's lie, *every fire yields to closer
-  examination*, kills him at ch 6. Clay ends at ch 34 doing the same
-  thing Logan did, getting close and looking hard at a new ground zero,
-  and survives because he brought the doubt Logan didn't have. The book
-  answers its own opening.
+  examination*, kills him at ch 3 (his single chapter). Clay ends at ch 34
+  doing the same thing Logan did, getting close and looking hard at a new
+  ground zero, and survives because he brought the doubt Logan didn't have.
+  The book answers its own opening.
 
 ---
 
@@ -287,31 +314,48 @@ carries partial data that feeds Emory's later burst (ch 7-8).
 the season out of the top six inches, the Rehab worldview shown not
 stated: living soil is intact fungal web, dead patches are severance,
 and he has never stopped seeing the hollowed-out town in the severed
-network. Establish the childhood mine through present observation, the
-co-parenting fracture with Ligaya, and Sam, the adult son in uniform who
-chose neither the soil nor the lab. A distant haze on the northern
-horizon: Canadian smoke, normal, expected, this year carrying something.
-*Change:* the emotional spine and the coming vector are both on the
-board; the threat hasn't arrived yet.
+network. Establish the childhood mine through present observation. **A
+live, clipped call with Sam, on the page** (not reported): dutiful and
+distant, and Clay reaches for soil talk because he can't reach for feeling
+— and Sam names it, that his father talks about the season instead of
+talking to him, being the academic instead of the parent. Sam is right and
+Clay can't answer it. Surface the co-parenting fracture in the present —
+the Iowa-vs-Titan move, the "selling out" he threw at Ligaya, Sam as the
+child they fought over. A distant haze on the northern horizon: Canadian
+smoke, normal, expected, this year carrying something. *Change:* the
+emotional spine and the coming vector are both on the board; Sam is a
+person, not a concept; the threat hasn't arrived yet.
 
-**Ch 3 — Logan (fire).** The boreal ground-zero fire near Slave Lake.
-Logan's competence rendered in field jargon and radio protocol; the crew
-shorthand; the dark flat humor. The fire behaves wrong: it isn't moving
-the way fuel load and wind say it should, and there's corrosion where
-there shouldn't be, metal reading strange on the ground. He reports the
-anomaly up the chain as a question, per protocol, not bravery. *Change:*
-the threat is on the ground and behaving outside the framework, and the
-one man watching it has no reason yet to distrust his framework.
+**Ch 3 — Logan (fire). LOGAN DIES (single chapter).** The boreal
+ground-zero fire near Slave Lake. Logan's competence rendered in field
+jargon and radio protocol; the crew shorthand; the dark flat humor —
+established fast because we lose him fast. The fire behaves wrong: it isn't
+moving the way fuel load and wind say it should, and there's corrosion
+where there shouldn't be, metal reading strange on the ground. He reports
+the anomaly up the chain as a question, per protocol, not bravery. Then the
+data won't resolve, so he does the one thing his training dictates: closes
+distance to look harder, radio protocol tightening to call signs, repeating
+observations because naming them again is the only tool left. His final
+transmissions read like a man trying to make a measurement make sense, not
+a man who knows he's dying. He takes the measurement and it kills him. No
+last-minute insight; the tragedy is his consistency. *Change:* the threat
+has a body count and still no name; the canary is down inside one chapter;
+Logan's lie (*every fire yields to closer examination*) is planted for Clay
+to answer at ch 34; POV narrowing begins, five become four.
 
 **Ch 4 — Ligaya (lab).** Titan Agronomics. Ligaya's three registers
 (corporate, scientific, personal); the seed project that is her life's
 argument that you engineer past a collapsing world rather than wait for
 it to heal. Maricel's call, warmth breaking the executive composure, the
-Visayas underneath. She catches an anomaly in Wainwright parent-company
+Visayas underneath — set against a refracted Sam beat: she can reach her
+mother and cannot reach her son. Surface her side of the fracture (she took
+the Titan job to feed people at scale; Clay branded it selling out; Sam the
+child they fought over). She catches an anomaly in Wainwright parent-company
 data, enough to know Titan is sitting on something, and chooses not to
 pull the thread because Titan is the only entity that can build her seed.
-*Change:* the willful blindness is established as a choice, seeded for
-the reckoning.
+*Change:* the willful blindness is established as a choice — and this ch-4
+anomaly is the load-bearing lever she will later crack the cover-up from
+(ch 22), not a lucky external clue.
 
 **Ch 5 — Andrew (sea).** Deep-sea ROV recovery, hydrostatic pressure and
 the abyssal dark, the tether, the crush at depth. Andrew's eighteen years
@@ -323,15 +367,20 @@ technician's conscience; Corrales, the maritime-safety outsider he'll
 have to keep quiet. *Change:* the man who will bury the evidence is in
 position before the evidence exists.
 
-**Ch 6 — Logan (fire). LOGAN DIES.** The fire still won't resolve. The
-data won't make sense, so Logan does the only thing his training and his
-confidence tell him to do: he closes distance to look harder, tightening
-the radio loop, repeating observations because naming them again is the
-only tool left. His final transmissions read like a man trying to make a
-measurement make sense, not a man who knows he's dying. He takes the
-measurement and it kills him. *Change:* the canary is down; the threat
-has a body count and still no name; Logan's lie (*every fire yields to
-closer examination*) is planted for Clay to answer at ch 34.
+**Ch 6 — Clay (soil). SECOND LEAD BEAT.** A few days after ch 2. Clay
+working the ground with nothing yet wrong in the soil — the dramatic irony
+is that the reader, fresh from Logan's death, knows what's coming and Clay
+does not. The Sam fracture deepened in the present (a text drafted and not
+sent, or a colleague's easy family news landing wrong): the Iowa-vs-Titan
+split, the "selling out," Sam as the child they fought over. Then the smoke
+arrives over Iowa — the northern haze thickens into a real smoke day,
+ordinary and expected, filtering the light, treated as seasonal — the
+vector now physically overhead, carrying spores no one can see. Close on
+Clay reading the smoke the way he reads soil: a system doing something,
+watched by a man who trusts systems and is about to be betrayed by one.
+*Change:* the co-lead is planted a second time so the reader knows whose
+book this is before ch 11; the vector has reached Iowa; a deliberate breath
+of dread between Logan's death (ch 3) and Emory's end (ch 7-8).
 
 **Ch 7 — Emory (orbit).** Emory reconstructs the breach from telemetry
 and the murky scans, escalating through the system exactly as she
@@ -388,12 +437,17 @@ him start miles behind what they know.
 
 **Ch 12 — Ligaya (lab).** Titan is tasked, top-down, to engineer crops
 for "shifting soil chemistry," and never told what ML actually is. The
-relayed burst reaches Ligaya through Marek Sobol, the retired telecom
-hand who caught Emory's two-watt signal and didn't understand it: a
-fragment she can't parse and files away. Another Maricel call, crops
-failing in the Visayas now too. *Change:* the warning has reached a
-person who can act on it, dormant; the global scale is seeded; Ligaya's
-blindness is under its first real pressure.
+relayed burst reaches Ligaya through Marek Sobol, the retired telecom hand
+who caught Emory's two-watt signal — and it funnels to her for a *reason*,
+not by luck: the fragment carries Wainwright telemetry markers that route
+any technical listener toward the parent company, and Marek's prairie/ag
+world (or a Maricel connection) reaches the one Titan scientist who can be
+reached. She can't fully parse it and files it away, but it snags because
+it corroborates the anomaly she already chose not to look at in ch 4.
+Another Maricel call, crops failing in the Visayas now too. *Change:* the
+warning is dormant and demoted to corroboration (her own buried knowledge,
+not this signal, will crack the case at ch 22); the global scale is seeded;
+Ligaya's blindness is under its first real pressure.
 
 **Ch 13 — Clay (soil).** Deeper investigation. Clay isolates the
 mechanism: something is stripping molybdenum, iron, and zinc from the
@@ -464,24 +518,34 @@ survival strategies die in the same breath, from two POVs. *Change:* the
 central question flips from *can we stop it* to *what do we save when we
 can't*. Triage is now the only game.
 
-**Ch 21 — Clay (soil).** Collapse goes continental. Infrastructure rots,
-the Corn Belt fails in patches, the food math turns ugly. Sam's military
-unit is mobilized to a response zone: the military-intervention thread
-activates, and Clay's goal narrows to a single line, get to his son.
-Under real fear, especially about Sam, his sentences strip to bone and he
-names what he sees in sequence to steady himself. *Change:* the personal
+**Ch 21 — Clay (soil).** Collapse goes continental as a *systems cascade*,
+not miracle spread: the Corn Belt fails in hard-hit patches (soil
+colonization stays slow and patchy) while panic, price shocks, and brittle
+supply chains tip the food math; steel-to-iron-sulfide corrosion (ML's
+fingerprint) runs in parallel. Render it refracted through Clay and Sam,
+never as an omniscient news montage. Sam's military unit is mobilized to a
+response zone: the military-intervention thread activates, and Clay's goal
+narrows to a single line, get to his son. Under real fear, especially about
+Sam, his sentences strip to bone and he names what he sees in sequence to
+steady himself. *Change:* the personal
 stakes and the containment thread fuse through Sam; the fear is on the
 page.
 
-**Ch 22 — Ligaya (lab).** Ligaya pulls the thread she chose not to pull.
-She reconnects the filed burst fragment (Marek) to the anomalies she saw
-in Wainwright's data and understands that the parent company knew, from
-orbit, from the beginning. She faces what her chosen blindness cost, the
-network Clay believes in stops being an abstraction. She needs proof of
-the cover-up, and the only proof that exists is on a drive she doesn't
-know about yet, in the hands of a man she'll have to find. *Change:*
-Ligaya turns from complicity toward the Confession; the Emory thread pays
-off as the lever.
+**Ch 22 — Ligaya (lab).** Ligaya pulls the thread she chose not to pull —
+driven by guilt, not luck. She goes back to the anomaly she saw in
+Wainwright's data in ch 4 and, with the collapse now undeniable, reads what
+she refused to read then: the parent company knew, from orbit, from the
+beginning. The filed burst fragment (Marek) *corroborates* it; it does not
+do the work — her own culpability does. She reconstructs who the sender
+was: an engineer who died getting the warning out past the same institution
+Ligaya kept herself from questioning, so Emory becomes real to her (the
+posthumous humanizing beat that pays back the reader's Act I investment).
+She faces what her chosen blindness cost; the network Clay believes in
+stops being an abstraction. She needs proof of the cover-up, and the only
+proof that exists is on a drive she doesn't know about yet, in the hands of
+a man she'll have to find. *Change:* Ligaya turns from complicity toward the
+Confession, cracking the case from her own buried knowledge; the Emory
+thread pays off as corroboration and as the beat that humanizes the dead.
 
 **Ch 23 — Andrew (sea).** The pressure peaks. Vasquez won't let it go;
 Corrales is one document from the truth; the collapse is undeniable now.
@@ -492,14 +556,21 @@ edge of the choice his external-drive save proved he already knew was
 his.
 
 **Ch 24 — Andrew (sea). THE CONFESSION.** Ligaya forces the cover-up
-toward the open (through Corrales, through the traced burst, through
+toward the open (through Corrales, through her own reconstruction, through
 Titan's own exposure), and Andrew, cornered and finally unable to file
 the weight under procedure, surfaces the external-drive copy against
-Arthur Wainwright, the man who made him. Costly, partial, too late, paid
-for at real price. *This is not the climax and it does not unlock the
-phosphorus problem; there is no cure in the drive.* Its function is
-singular: it makes the truth undeniable. *Change:* the evidence leaves
-the drawer and the cover-up cannot survive it.
+Arthur Wainwright, the man who made him. Arthur played as the panicking
+founder, not a cartoon villain: cornered, he reaches for the personal
+loyalty between them (not corporate power), and he is not entirely wrong
+that this ends the company and the world-critical work he built — his first
+call was a containment decision that curdled, and he still can't separate
+the safety logic from the liability logic. This makes the betrayal cost
+more. Costly, partial, too late, paid for at real price — Andrew betrays a
+frightened old man who was good to him and wasn't entirely wrong. *This is
+not the climax and it does not unlock the phosphorus problem; there is no
+cure in the drive.* Its function is singular: it makes the truth
+undeniable. *Change:* the evidence leaves the drawer and the cover-up
+cannot survive it.
 
 **Ch 25 — Ligaya (sea/lab, Andrew present). SUPPRESSION BREAKS.** The
 data goes to the government. Corporate suppression collapses; Arthur
@@ -540,11 +611,14 @@ believes.
 
 **Ch 29 — Clay (soil). FORCED RECONCILIATION.** Clay and Sam, thrown
 into proximity by the same containment that is forcing the land apart. The
-reconciliation is awkward, costly, and refuses to come clean; Sam asks
-the questions that crack Clay's calm, reads the certainty he left in both
-parents. Forced connection mirroring forced containment. *Change:* the
-severed family network is being forced back into contact, at cost, the
-one severance Clay can still act on.
+reconciliation happens through shared competent labor on the Line (truer to
+Clay's voice than a talky heart-to-heart), awkward, costly, refusing to come
+clean; Sam asks the questions that crack Clay's calm, reads the certainty he
+left in both parents. Pay off the ch-2 charge — Clay talking about soil
+instead of talking to his son — by having the working ground finally become
+the place they can talk. Forced connection mirroring forced containment.
+*Change:* the severed family network is being forced back into contact, at
+cost, the one severance Clay can still act on.
 
 **Ch 30 — Ligaya (lab/field). THE SYNTHESIS PROVEN.** Ligaya deploys the
 engineered seed on the held ground and it keeps the protected land
@@ -563,12 +637,19 @@ resolves on connection forced, chosen, and costly, on the network of
 people holding, not on whether any single measurement came out right.**
 *Change:* the wound is answered; the line holds enough.
 
-**Ch 32 — Clay (soil, Ligaya present). AFTERMATH.** What was saved and
-what was lost: permanent dead zones behind the line, the Corn Belt partly
-lost and partly held, no cure and none coming. Clay and Ligaya's divide
-synthesized, quietly, in what they build next. Bittersweet, earned by
-chemistry, not authorial cruelty. *Change:* the world's new shape is set;
-the cost is counted.
+**Ch 32 — Clay (soil, Ligaya present). AFTERMATH.** **Contained, not cured.**
+What was saved and what was lost: permanent dead zones behind the line, the
+Corn Belt partly lost and partly held, no cure and none coming — the loss
+real, bounded, permanent. Triage rendered as a choice people made and live
+with (which land defended, which abandoned), not a tragedy that merely
+happened. Clay and Ligaya's divide synthesized, quietly, in what they build
+next — each finally granting the other's faith was legitimate. Then the
+trajectory turns forward: the organism boxed by the germination-floor
+firebreak, held ground producing, the seed working, the line holding,
+humanity learning to live alongside the thing. Not a victory over it — a way
+to go on. Bittersweet, earned by chemistry, not authorial cruelty. *Change:*
+the world's new shape is set and the cost is counted, but the book closes
+forward, not down.
 
 **Ch 33 — Andrew (sea). THE COST.** Andrew's coda: the price of the
 Confession, Arthur, the ruin and the partial redemption that never comes
@@ -578,11 +659,13 @@ cost; the redemption stays partial, as seeded.
 
 **Ch 34 — Clay (soil). GROUND ZERO, CLOSED.** The book closes where it
 opened. Clay stands at the Midwest's new ground zero doing what Logan the
-canary did in chapter 6, getting close, looking hard, taking the
+canary did in chapter 3, getting close, looking hard, taking the
 measurement, but with the veteran's skepticism Logan never had. He
 completes the measurement Logan died taking, and survives it because he
 brought the doubt Logan lacked. Logan's lie (*every fire yields to closer
-examination*) is answered. The loop closes on the last image, not on a
+examination*) is answered. The measurement taken and survived is the image
+of a species that has learned to live alongside the thing, not one that beat
+it — contained, not cured. The loop closes on the last image, not on a
 summary. *Change:* the canary's work is finished by a man who knew to
 doubt his own framework; the book has answered its own opening.
 
