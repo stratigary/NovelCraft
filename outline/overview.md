@@ -43,8 +43,8 @@ worse; Ligaya confirms the phosphorus kill.
 
 ## One-line hook per chapter
 
-1. The sample reads wrong, and eleven honest years won't be enough to get
-   the warning out.
+1. The station's nitrogen is disappearing and oxygen isn't, and the
+   failsafe that jettisons the lab module takes a colleague with it.
 2. Clay reads severance in the soil and estrangement in his son, with
    Canadian smoke on the northern horizon.
 3. The ground-zero fire won't move the way fire is supposed to move.

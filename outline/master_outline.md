@@ -267,15 +267,21 @@ This midpoint reverses *direction*.
 ### ACT I — THE BREACH
 
 **Ch 1 — Emory (orbit).** Kestrel-7, eleven years of Emory's careful
-work made physical in a station she knows by its alert tones. The
-Wainwright sample: a warm, wet, metal-rich canister reading wrong,
-scans coming back murky (biofilm attenuation, though no one knows that
-yet). Establish Yeh (the command track she refused), the ground-control
-lockdown culture, Emory's faith that honest work inside a real
-institution is doing right. Germination catches; containment integrity
-fails; ground control orders the research module ejected to burn up on
-reentry. Emory logs everything in defensible language. *Change:* the
-organism is loose and the evidence is falling.
+work made physical in a station she knows by its alert tones. The cold
+open: nitrogen concentration in the research module dropping, automated
+systems compensating (burning through N2 stores, but O2 steady, ruling
+out a leak). Inside the module, two lab scientists working the Wainwright
+sample (warm, wet, metal-rich canister); corrosion on interior surfaces,
+scans coming back murky. Emory flags the anomaly from ops, runs the
+numbers, cannot explain it. Containment integrity degrades; ground
+control triggers the failsafe; the research module is jettisoned. One
+scientist is lost inside the module. A second escapes into the main
+station with partial data and observations from inside the breach.
+Establish Yeh, the ground-control lockdown culture, Emory's faith that
+honest work inside a real institution is doing right. Neither Emory nor
+the reader can name what happened. *Change:* the organism is loose and
+falling toward Earth; a colleague is dead; the surviving scientist
+carries partial data that feeds Emory's later burst (ch 7-8).
 
 **Ch 2 — Clay (soil).** The Iowa field research station. Clay reading
 the season out of the top six inches, the Rehab worldview shown not
