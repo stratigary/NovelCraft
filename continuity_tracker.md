@@ -10,7 +10,7 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 
 | Ch | Day(s) | Key event |
 |----|--------|-----------|
-| 1 | 0 | Kestrel-7 breach; lab module jettisoned; one scientist lost, one survives with partial data |
+| 1 | 0 | (final, ch01) Kestrel-7: selective N2 loss in research module (0.4 kPa/~6 hr, O2 flat), accelerating draw → reserve "inside thirty hours"; corrosion + RF-attenuated scans + hull thinning; Houston orders "containment protocol Charlie" → module jettisoned. Bellamy DIES inside; Tierney escapes with partial-data unit. |
 | 2 | ~0 (concurrent) | Clay reads the season in Iowa; Canadian smoke on horizon |
 | 3 | 0-2 | Ground-zero fire near Slave Lake; Logan reports anomaly, closes distance, and DIES (single chapter) |
 | 4 | ~1 | Ligaya catches Wainwright data anomaly, chooses not to look; refracted Sam beat vs. Maricel |
@@ -58,6 +58,8 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 | Logan | Ground zero near Slave Lake (DEAD as of ch 3) | 3 |
 | Sam | Enlisted, location unspecified | 2 (mentioned) |
 | Yeh | Kestrel-7 (DEAD with Emory, ch 8) | 8 |
+| Ruth Bellamy | Research module — deceased (final, ch01). Last known state: senior lab scientist, ~11 yr aboard; stayed at instruments pulling final sample record; caught inside module at separation. | 1 |
+| Nolan Tierney | Kestrel-7 main station, aft passage/rack (final, ch01) — escaped module before separation with portable data unit | 1 |
 | Maricel | Philippines (Visayas) | 4 (phone) |
 | Vasquez | Andrew's recovery vessel | 10 |
 | Corrales | External (maritime safety) | 10 |
@@ -121,6 +123,22 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 
 - Kestrel-7 is Wainwright's crewed orbital platform
 - The research module was jettisoned on Day 0; one scientist lost inside, one survived with partial data
+
+**Ch01 concrete details (final, ch01):**
+- Anomaly signature: research-module N2 sat 0.4 kPa under nominal, sliding ~6 hr on an even grade; O2 dead flat; total pressure in tolerance (automated bleed covering from stored N2). Selective N2 loss, not a proportional leak.
+- N2 draw was accelerating (building on itself, not steady); at that acceleration the station's stored-nitrogen reserve was projected "inside thirty hours and dropping."
+- Corrosion: fresh pitting + "black-blue" (iron-sulfide, Emory's private read — not logged as such) discoloration on 304 ("three-oh-four") stainless standoffs/fittings, aft of the environmental block at the standoff cluster and two bulkhead penetrations under it; absent at shift-start walkdown.
+- Scan of the sample canister returned RF attenuation / murky partial reflection; interior unresolvable; rerun twice, same result. Bellamy calibrates the instrument against the canister every shift.
+- Structural: pressure-hull wall-thickness loss at two aft points under the standoff cluster (interior side) — the hull-integrity chime, heard once before outside a drill.
+- Ground control directive named on-page: "Execute containment protocol Charlie" (Houston/Wainwright) — seal umbilical, safe crew to main station, prepare emergency separation. Arrived faster than light-lag + human decision-loop should allow; requested NO scan/corrosion/nitrogen diagnostics before ordering separation.
+- Separation: pyrotechnic bolts, "eleven pounds of shaped charge" cut the umbilical; hard-dock seal slammed home; sequence fired on protocol timing, not Emory's count. Bellamy on the wrong side.
+- Jettisoned module carries no propulsion; descending trajectory; entry interface 90–112 minutes post-separation; designed to break apart and burn on reentry.
+- Bellamy's last transmission: "You've got it, Nolan. Go." Her habitual tuneless humming (heard across 11 yr of shared shifts) cut off mid-note at umbilical severance — no trailing off.
+- Tierney's portable data unit ("size of a lunchbox"): corrosion sequence, attenuated scans, module atmosphere logs, sample instrument trace — partial record; stowed on aft rack bench charger.
+- Emory's log entry ran ~400 words, procedurally complete, defensible, containing no explanation.
+- Station texture: recurring "number three atmosphere processor running a half-tone flat" (chapter bookend). Emory's ops-bay workbench is bulkhead-bolted at knee height (she retrofitted the clamps in year three). Sample opened via module intercom; Emory sees the module only through boards/telemetry.
+- Yeh (commander, ops present, alive ch01): Houston wants the annual pressure survey pushed up a quarter and the certification schedule reworked; Yeh again nudges Emory toward the command title; she declines. Warm asymmetry — he took command track nine years ago, she stayed with the tools.
+- Closed maintenance item 4471: coolant loop B manual isolation valve, seal replacement + retorque to 40 inch-pounds.
 - Dormancy shells survive reentry above 1500 C (refractory by design)
 - Germination requires ALL THREE: heat + liquid water + bioavailable metal
 - ML is a chemolithoautotroph; does NOT feed on organic matter
@@ -144,4 +162,4 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 
 ---
 
-*Updated through: ch24 stubs (planned). Will be updated after each drafted chapter.*
+*Updated through: ch24 stubs (planned); ch01 promoted to final (drafts/ch01.md, phase_state: directed). Will be updated after each drafted chapter.*
