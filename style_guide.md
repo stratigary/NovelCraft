@@ -26,16 +26,24 @@ punchy sentences used as a stylistic device to simulate tension (e.g.,
 standalone punch). Integrate fragments into fuller sentences, or don't
 use them.
 
-**No isolated reaction-beat one-liners.** Do not drop a short sentence onto
-its own line or paragraph to force a dramatic or reflective pause — the
-"let it land" beat. This is distinct from fragment stacking: it is a
-*single* grammatically complete sentence used as a manufactured beat,
-usually a character processing information ("Emory sat with that." "She
-let that settle." "That landed." "It hung there."). It reads as an AI tell
-every time. Fold the reaction into the surrounding prose, show it through
-action or what the character notices, or cut it. A standalone short
-sentence is permitted only when it is genuine action or hard fact carrying
-the scene forward, never when its job is to mark a pause.
+**Minimize one-sentence paragraphs.** A single sentence given its own
+paragraph is a heavy emphasis device, and the prose leans on it far too
+readily. Default to folding a lone sentence into the paragraph before or
+after it. Reserve the standalone one-sentence paragraph for a genuine,
+deliberate hinge — a hard fact or decisive action the chapter turns on
+("The module was away.") — and use it **at most once or twice per
+chapter**. If a chapter has a stack of them, most are lazy emphasis and
+should be merged into surrounding prose.
+
+**No isolated reaction-beat one-liners.** The worst version of the above:
+a short sentence dropped onto its own line to force a dramatic or
+reflective pause — the "let it land" beat. This is distinct from fragment
+stacking: it is a *single* grammatically complete sentence used as a
+manufactured beat, usually a character processing information ("Emory sat
+with that." "She let that settle." "That landed." "It hung there."). It
+reads as an AI tell every time and is never permitted. Fold the reaction
+into the surrounding prose, or show it through action or what the
+character notices.
 
 **No parallel repetitive structures.** Do not repeat the same sentence
 pattern across consecutive sentences ("She thought about X. She thought
@@ -45,7 +53,14 @@ Vary the syntax.
 **No rule of three.** Do not construct lists, examples, or parallel
 structures in sets of exactly three. Add or remove one item.
 
-**No "Not X, but Y" constructions.** Rewrite them.
+**No "Not X, but Y" constructions, in any disguise.** This includes the
+comma-and-"but" form ("Not an alarm, but a trend flag"), the em-dash or
+colon form, and — most commonly missed — the **period-separated
+appositive** where the negation and its correction are split into a
+fragment pair: "Not an alarm. A trend flag, amber." "Not a leak. Something
+worse." "Not fear. Something colder." All of these are the same move:
+state what a thing isn't, then supply what it is as a manufactured beat.
+Rewrite into a single direct statement of what the thing actually is.
 
 **No walls of text.** Break long passages into shorter paragraphs.
 
@@ -224,17 +239,16 @@ I reaching for a familiar one?
 - **"in the way that"** — weak analogical hedging. Replace with a direct
   comparison, a concrete detail, or a standalone declarative sentence.
 
-- **"the way [X does Y]"** — the same analogical hedging without the
-  leading "in." "She heard it first, the way she heard most of Kestrel-7."
-  "He read it the way he read everything." "Cut clean the way a signal
-  drops." Overused, it becomes a verbal tic that substitutes a vague
-  comparison for a specific image. Not every "the way" is wrong (literal
-  uses like "the way out," "no way to know," reported manner in dialogue
-  are fine), but the *manner-comparison* construction "[verb] the way
-  [something else verbs]" should be rare. Prefer the direct image: instead
-  of "cut clean the way a signal drops," write what actually happened.
-  Budget: at most one per chapter, and only when the comparison earns its
-  place. Rewrite the rest.
+- **"the way [X does Y]" — do not use.** The same analogical hedging
+  without the leading "in." "She heard it first, the way she heard most of
+  Kestrel-7." "He read it the way he read everything." "Cut clean the way
+  a signal drops." "Stopped hearing it the way you stop hearing your own
+  pulse." It is a verbal tic that substitutes a vague comparison for a
+  specific image, and it does not get a per-chapter allowance: rewrite
+  every manner-comparison instance into the direct image or concrete
+  detail. Literal, non-comparison uses are still fine ("the way out," "no
+  way to know," reported manner inside dialogue). The banned shape is
+  "[verb] the way [something else verbs]" used as a simile substitute.
 
 - **AI processing-beat tropes — never use.** These are the canned phrases
   for "a character pauses to absorb something." Ban unconditionally:
@@ -264,7 +278,10 @@ order:
 
 1. Scan for em dashes (—) and replace each with a colon, comma, or
    parentheses as appropriate.
-2. Check for "Not X, but Y" constructions and rewrite them.
+2. Check for "Not X, but Y" constructions in every disguise — the
+   comma-and-"but" form, the em-dash/colon form, and the period-separated
+   appositive fragment pair ("Not an alarm. A trend flag."). Rewrite each
+   into a single direct statement.
 3. Count items in all lists and parallel structures. If any set contains
    exactly three items, add or remove one.
 4. Look for parallel repetitive structures (repeated sentence patterns
@@ -272,16 +289,18 @@ order:
 5. Find fragment stacking (short punchy sentences in sequence used for
    effect) and integrate them into fuller sentences.
 6. Search the draft for every word on the banned word list.
-7. Search the draft for every banned structural phrase. Find every
-   instance of "in the way that" and "the way [X does Y]" manner-
-   comparisons; rewrite all but at most one per chapter into a direct
-   image. Find every AI processing-beat trope ("sat with that," "let that
-   sit/land/settle," "waited a beat," "held/hung there," and the rest of
-   the list) and every pause-sense use of "beat"; rewrite or cut each.
-8. Find isolated reaction-beat one-liners: a single short sentence given
-   its own line/paragraph to manufacture a dramatic or reflective pause.
-   Fold each into the surrounding prose or cut it, unless it is genuine
-   action or hard fact driving the scene.
+7. Search the draft for every banned structural phrase. Rewrite every
+   instance of "in the way that" and every "the way [X does Y]" manner-
+   comparison into a direct image (no per-chapter allowance). Find every
+   AI processing-beat trope ("sat with that," "let that sit/land/settle,"
+   "waited a beat," "held/hung there," and the rest of the list) and every
+   pause-sense use of "beat"; rewrite or cut each.
+8. Count one-sentence paragraphs. Fold lone sentences into the surrounding
+   paragraph; keep at most one or two standalone one-sentence paragraphs
+   per chapter, reserved for a genuine hinge (hard fact or decisive
+   action). Delete every isolated reaction-beat one-liner (a short
+   sentence marking a manufactured pause) by folding it into surrounding
+   prose or showing the reaction through action.
 9. Check that every scene containing two or more characters includes at
    least one exchange of direct speech. If a scene shows characters
    interacting but renders it entirely as narrated summary, rewrite the

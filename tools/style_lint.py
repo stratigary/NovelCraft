@@ -12,8 +12,8 @@ reaction-beat one-liners, parallel structures, passive voice, summary
 conclusions, sensory grounding, scene coverage) still require reading
 the chapter. The "the way [X verbs]" comparison and bare "beat" are
 reported as context checks: literal uses are fine, manner-comparison /
-pause-sense uses are not — verify each and keep "the way" to at most one
-per chapter.
+pause-sense uses are not — verify each and rewrite every manner-comparison
+"the way" (no per-chapter allowance).
 
 Exit code is 0 always; this is a reporter, not a gate.
 """
@@ -99,6 +99,11 @@ def check(path):
             add("not-x-but-y", lineno, line, m)
         for m in re.finditer(r"\b(?:was|is|are|were)n't just\b|\bnot just\b", line, re.IGNORECASE):
             add("not-just", lineno, line, m)
+        # "Not X. Y." period-separated appositive correction (disguised not-x-but-y)
+        for m in re.finditer(
+            r"\bNot\s+(?:an?|the)?\s*[^.?!;]{1,40}[.?!]\s+(?:An?|The|Something|Just|Only|Worse|Colder)\b",
+            line):
+            add("not-x-appositive", lineno, line, m)
         for m in re.finditer(r"\bin the way that\b|\bin the \w+ way\b", line, re.IGNORECASE):
             add("in-the-way", lineno, line, m)
         # AI processing-beat tropes: hard ban
@@ -114,7 +119,7 @@ def check(path):
             add("processing-beat-trope", lineno, line, m)
         # "the way [X verbs]" manner-comparison: soft, budget 1/chapter
         for m in re.finditer(r"\bthe way (?:he|she|it|they|you|a|an|the)\b", line, re.IGNORECASE):
-            add("the-way-comparison-check-context:budget-1", lineno, line, m)
+            add("the-way-comparison-check-context:rewrite-all", lineno, line, m)
         # bare "beat" as possible pause-unit: soft context check
         for m in re.finditer(r"\bbeats?\b", line, re.IGNORECASE):
             add("beat-check-context:pause-sense-banned", lineno, line, m)
