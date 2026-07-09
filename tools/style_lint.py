@@ -7,9 +7,13 @@ Usage:
 
 Detects the regex-checkable subset of the Phase 4 checklist and prints
 line numbers + matched text so the editor can jump straight to each fix.
-Judgment-only checks (rule of three, fragment stacking, parallel
-structures, passive voice, summary conclusions, sensory grounding,
-scene coverage) still require reading the chapter.
+Judgment-only checks (rule of three, fragment stacking, isolated
+reaction-beat one-liners, parallel structures, passive voice, summary
+conclusions, sensory grounding, scene coverage) still require reading
+the chapter. The "the way [X verbs]" comparison and bare "beat" are
+reported as context checks: literal uses are fine, manner-comparison /
+pause-sense uses are not — verify each and keep "the way" to at most one
+per chapter.
 
 Exit code is 0 always; this is a reporter, not a gate.
 """
@@ -97,6 +101,23 @@ def check(path):
             add("not-just", lineno, line, m)
         for m in re.finditer(r"\bin the way that\b|\bin the \w+ way\b", line, re.IGNORECASE):
             add("in-the-way", lineno, line, m)
+        # AI processing-beat tropes: hard ban
+        for m in re.finditer(
+            r"\b(?:sat|sit) with (?:that|it|this)\b"
+            r"|\blet (?:that|it|the \w+) (?:sit|land|settle|stretch)\b"
+            r"|\b(?:waited|wait) (?:a|another) beat\b"
+            r"|\b(?:a|another|one|two|three|half a) beats? (?:passed|later|of silence)\b"
+            r"|\bafter (?:a|another) beat\b|\bfor (?:a|another) beat\b"
+            r"|\b(?:missed|skipped) a beat\b"
+            r"|\bhung (?:there|in the air)\b|\bheld there\b",
+            line, re.IGNORECASE):
+            add("processing-beat-trope", lineno, line, m)
+        # "the way [X verbs]" manner-comparison: soft, budget 1/chapter
+        for m in re.finditer(r"\bthe way (?:he|she|it|they|you|a|an|the)\b", line, re.IGNORECASE):
+            add("the-way-comparison-check-context:budget-1", lineno, line, m)
+        # bare "beat" as possible pause-unit: soft context check
+        for m in re.finditer(r"\bbeats?\b", line, re.IGNORECASE):
+            add("beat-check-context:pause-sense-banned", lineno, line, m)
         for m in re.finditer(r"\bit was as if\b", line, re.IGNORECASE):
             add("it-was-as-if (max 1/chapter)", lineno, line, m)
         for w in FILLERS:

@@ -26,6 +26,17 @@ punchy sentences used as a stylistic device to simulate tension (e.g.,
 standalone punch). Integrate fragments into fuller sentences, or don't
 use them.
 
+**No isolated reaction-beat one-liners.** Do not drop a short sentence onto
+its own line or paragraph to force a dramatic or reflective pause — the
+"let it land" beat. This is distinct from fragment stacking: it is a
+*single* grammatically complete sentence used as a manufactured beat,
+usually a character processing information ("Emory sat with that." "She
+let that settle." "That landed." "It hung there."). It reads as an AI tell
+every time. Fold the reaction into the surrounding prose, show it through
+action or what the character notices, or cut it. A standalone short
+sentence is permitted only when it is genuine action or hard fact carrying
+the scene forward, never when its job is to mark a pause.
+
 **No parallel repetitive structures.** Do not repeat the same sentence
 pattern across consecutive sentences ("She thought about X. She thought
 about Y. She thought about Z." or "She knew X. She knew Y. She knew Z.").
@@ -213,6 +224,33 @@ I reaching for a familiar one?
 - **"in the way that"** — weak analogical hedging. Replace with a direct
   comparison, a concrete detail, or a standalone declarative sentence.
 
+- **"the way [X does Y]"** — the same analogical hedging without the
+  leading "in." "She heard it first, the way she heard most of Kestrel-7."
+  "He read it the way he read everything." "Cut clean the way a signal
+  drops." Overused, it becomes a verbal tic that substitutes a vague
+  comparison for a specific image. Not every "the way" is wrong (literal
+  uses like "the way out," "no way to know," reported manner in dialogue
+  are fine), but the *manner-comparison* construction "[verb] the way
+  [something else verbs]" should be rare. Prefer the direct image: instead
+  of "cut clean the way a signal drops," write what actually happened.
+  Budget: at most one per chapter, and only when the comparison earns its
+  place. Rewrite the rest.
+
+- **AI processing-beat tropes — never use.** These are the canned phrases
+  for "a character pauses to absorb something." Ban unconditionally:
+  "sat with that," "sat with it," "let that sit," "let it sit," "let that
+  land," "let it land," "let that settle," "let it settle," "waited a
+  beat," "a beat passed," "after a beat," "for a beat," "half a beat,"
+  "missed a beat," "skipped a beat," "held there," "hung there," "hung in
+  the air," "let the silence stretch." Show the reaction through body,
+  action, or a concrete noticed detail instead.
+
+- **"beat" as a unit of pause — never use.** The pause-timing sense of
+  "beat" ("she waited a beat," "a beat of silence," "two beats later") is
+  a screenwriting import and an AI tell in prose. The word is allowed only
+  in its literal senses: a pulse or heartbeat, a rhythm, a patrol beat, or
+  striking something. If it marks time or silence, cut it.
+
 ### Per-book additions
 
 - **No info-dump monologues.** Characters do not deliver explanations the reader hasn't earned through scene context. If the science needs to reach the reader, it arrives through a character solving a problem, arguing with a colleague, or noticing something wrong. Never through a speech to a captive audience.
@@ -235,15 +273,23 @@ order:
    effect) and integrate them into fuller sentences.
 6. Search the draft for every word on the banned word list.
 7. Search the draft for every banned structural phrase. Find every
-   instance of "in the way that" and rewrite the sentence.
-8. Check that every scene containing two or more characters includes at
+   instance of "in the way that" and "the way [X does Y]" manner-
+   comparisons; rewrite all but at most one per chapter into a direct
+   image. Find every AI processing-beat trope ("sat with that," "let that
+   sit/land/settle," "waited a beat," "held/hung there," and the rest of
+   the list) and every pause-sense use of "beat"; rewrite or cut each.
+8. Find isolated reaction-beat one-liners: a single short sentence given
+   its own line/paragraph to manufacture a dramatic or reflective pause.
+   Fold each into the surrounding prose or cut it, unless it is genuine
+   action or hard fact driving the scene.
+9. Check that every scene containing two or more characters includes at
    least one exchange of direct speech. If a scene shows characters
    interacting but renders it entirely as narrated summary, rewrite the
    key exchange as dialogue.
-9. Check for over-use of expanded verb forms ("did not," "was not,"
-   "could not," "it is"). Unless the character is established as formal
-   or the moment calls for deliberate emphasis, convert to contractions.
-10. Confirm no scene ends with a moralistic summary or "outline voice"
+10. Check for over-use of expanded verb forms ("did not," "was not,"
+    "could not," "it is"). Unless the character is established as formal
+    or the moment calls for deliberate emphasis, convert to contractions.
+11. Confirm no scene ends with a moralistic summary or "outline voice"
     wrap-up. Cut to the last action or image.
 
 Only present work after completing all checks.
