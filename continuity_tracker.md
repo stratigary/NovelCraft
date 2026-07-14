@@ -11,7 +11,7 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 | Ch | Day(s) | Key event |
 |----|--------|-----------|
 | 1 | 0 | (final, ch01) Kestrel-7: selective N2 loss in research module (0.4 kPa/~6 hr, O2 flat), accelerating draw → reserve "inside thirty hours"; corrosion + RF-attenuated scans + hull thinning; Houston orders "containment protocol Charlie" → module jettisoned. Bellamy DIES inside; Tierney escapes with partial-data unit. |
-| 2 | ~0 (concurrent) | Clay reads the season in Iowa; Canadian smoke on horizon |
+| 2 | ~0 (concurrent) | (final, ch02) Clay pulls cores at ISU field station with Nora Ingram; walks tile-drainage outfall (iron ochre on creek bank surfaces childhood mine wound); live phone call with Sam at Fort Leonard Wood — Sam names Clay's deflection ("the professor voice"), reveals he enlisted to be neither parent's proof; Alberta wildfire smoke on northern horizon, dismissed as seasonal. |
 | 3 | 0-2 | Ground-zero fire near Slave Lake; Logan reports anomaly, closes distance, and DIES (single chapter) |
 | 4 | ~1 | Ligaya catches Wainwright data anomaly, chooses not to look; refracted Sam beat vs. Maricel |
 | 5 | ~1-2 | Andrew positioned over splashdown zone for recovery standby |
@@ -51,12 +51,12 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 
 | Character | Last known location | As of ch |
 |-----------|-------------------|----------|
-| Clay | Iowa field research station | 6 |
+| Clay | ISU field research station, rural Iowa (final, ch02; still there ch06) | 6 |
 | Ligaya | Titan Agronomics (corporate/lab) | 4 |
 | Emory | Kestrel-7 (DEAD as of ch 8) | 8 |
 | Andrew | At sea, recovery vessel | 10 |
 | Logan | Ground zero near Slave Lake (DEAD as of ch 3) | 3 |
-| Sam | Enlisted, location unspecified | 2 (mentioned) |
+| Sam | Fort Leonard Wood, in-processing (final, ch02) | 2 |
 | Yeh | Kestrel-7 (DEAD with Emory, ch 8) | 8 |
 | Ruth Bellamy | Research module — deceased (final, ch01). Last known state: senior lab scientist, ~11 yr aboard; stayed at instruments pulling final sample record; caught inside module at separation. | 1 |
 | Nolan Tierney | Kestrel-7 main station, aft passage/rack (final, ch01) — escaped module before separation with portable data unit | 1 |
@@ -110,7 +110,7 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 - **Synthesis:** Coming (ch 27, 30) — also each granting the other's faith was legitimate.
 
 ### Sam thread
-- **Status:** Live on the page early (clipped call with Clay ch 2 where he is right about his father; refracted vs. Ligaya ch 4). Age 20, enlisted. Grievance is specific: the child his parents fought over in the Iowa-vs-Titan split; enlisted to refuse being either parent's proof.
+- **Status:** Live on the page (final, ch02): clipped call with Clay where Sam names the deflection ("You're doing the thing... the professor voice"; "Mom used to call it"). Sam is 20, six weeks into in-processing at Fort Leonard Wood; formation at 0530; called between things, dutiful not hostile. Grievance spoken aloud: Clay stayed in Iowa, Ligaya took the Titan job, Clay called it selling out, she called it doing something that matters; Sam was the child they fought over. "The uniform isn't yours and it isn't hers. That's the whole point." Call ends unresolved — "I'll call when I can. It won't be regular." Refracted vs. Ligaya ch 4.
 - **Next beat:** Deepened (ch 6/15), mobilization (ch 21), deployment (ch 26), reconciliation through shared labor on the Line (ch 29), climax (ch 31). Military-containment thread COMMITTED.
 
 ### Logan → Clay loop
@@ -146,9 +146,9 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 - Nitrogenase uses FeMo cofactor; requires iron and molybdenum
 - Alternative nitrogenases (V-based, Fe-only) exist as real adaptations under Mo limitation
 - Phosphorus has no atmospheric reservoir; cannot be fixed from air
-- Sam is 20, enlisted military, Clay and Ligaya's son; the child his parents fought over in the split; appears live on the page in Act I (ch 2, ch 4)
+- Sam is 20, enlisted military (Fort Leonard Wood, in-processing), Clay and Ligaya's son; the child his parents fought over in the split; appears live on the page in Act I (final, ch02; ch 4)
 - Clay and Ligaya's marriage broke over Ligaya taking the Titan job and moving the family out of Iowa; Clay called it "selling out." Both faiths legitimate; neither is the villain.
-- Clay is at Iowa State (Ames), field research station
+- Clay is an associate professor of soil science at Iowa State (Ames), works from ISU field research station (final, ch02)
 - Ligaya is at Titan Agronomics (Wainwright's ag-tech subsidiary); her ch-4 buried anomaly is the load-bearing lever that cracks the cover-up (ch 22), not a lucky external clue
 - Andrew has 18 years with Wainwright; mentored by Arthur Wainwright personally
 - Emory had 11 years on Kestrel-7; came up through trades/military engineering
@@ -160,6 +160,16 @@ re-reads drafted chapters for continuity; this file is authoritative.*
 - The external drive is Andrew's private copy; the official record is deleted
 - Wildfire smoke is the continental spread vector (pyroconvection lofting)
 
+**Ch02 concrete details (final, ch02):**
+- Clay is an associate professor at Iowa State (Ames); works from an ISU field research station on a county gravel road, a real drive from campus. During sampling weeks he stays at the station and drives readings back. He owes campus a seminar section that afternoon.
+- Nora Ingram: Clay's graduate research assistant, second-year, present at the field station. Better in the field than most faculty; patient with cores, impatient with drifting instruments. She dismisses the wildfire smoke as seasonal ("Smoke's early this year"; "Supposed to clear by Thursday").
+- Station infrastructure: plot grid, instrument sheds, generator on idle cycle feeding dataloggers and soil moisture sensors, tile-drainage outfall emptying through corrugated pipe into a creek at the western fence line, gravel-parked truck. Core rack (half full, sixteen cores that morning).
+- Iron ochre (orange line) on creek bank at tile-drainage outfall: dissolved ferrous iron in tile water hits oxygen at the surface and precipitates as rust. Ordinary Iowa drain chemistry.
+- Clay's childhood wound: a lead-zinc mine "thirty years ago and four hundred miles east" whose tailings leached zinc and lead into the water table, severing the mycorrhizal web so completely nothing rooted for a generation. The town downstream hollowed out (boarded storefronts, empty lots, consolidated school, last gas station closed). His mother's house was the last occupied on its block; mine owners were in Delaware. The two images (soil horizon and hollowed county) are one to Clay: severance at different scales.
+- Sam Combs-Cruz: age 20, six weeks into in-processing at Fort Leonard Wood. Formation at 0530. Phone call is live on the page, clipped and dutiful, not hostile. Sam names Clay's deflection as "the professor voice" and says "Mom used to call it." Sam reveals the fracture: Clay stayed in Iowa, Ligaya took "the Titan job," Clay called it selling out, she called it "doing something that matters," Sam was the child they fought over. Sam enlisted to refuse being either parent's proof: "The uniform isn't yours and it isn't hers." Call ends unresolved ("I'll call when I can. It won't be regular").
+- The wildfire smoke is Alberta fires burning since May, riding south on continental flow. On the northern horizon (not yet overhead), dismissed as seasonal. Smoke puts a bronze tint on the water and a fine grit on the truck's windshield and instrument cases.
+- Nitrate probe drift: grid seven reading 20% above baseline; Nora recalibrated that morning. Clay's response: "Pull a wet sample and run it on the bench unit" -- field sensor reads a trend, bench unit reads the number. Seeds the ch11 disbelief mechanism (instruments that drift and get ground-truthed after the fact).
+
 ---
 
-*Updated through: ch24 stubs (planned); ch01 promoted to final (drafts/ch01.md, phase_state: directed). Will be updated after each drafted chapter.*
+*Updated through: ch24 stubs (planned); ch01-ch02 promoted to final (drafts/ch01.md, drafts/ch02.md, phase_state: directed). Will be updated after each drafted chapter.*
